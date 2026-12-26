@@ -69,4 +69,16 @@
     <string name="core_this_device_name_tablet">ថេប្លេត</string>
     <string name="core_this_device_casual_name_phone">ទូរសព្ទ</string>
     <string name="core_this_device_casual_name_tablet">ថេប្លេត</string>
+
+    <!-- Speech To Text (reading replies aloud) -->
+    <string name="core_speech_voice_default">លំនាំដើមរបស់ប្រព័ន្ធ</string>
+    <string name="core_speech_voice_clear">ច្បាស់</string>
+    <string name="core_speech_voice_warm">កក់ក្តៅ</string>
+    <string name="core_speech_voice_bright">ស្រស់ថ្លា</string>
+    <string name="core_speech_voice_deep">ធ្ងន់</string>
+    <string name="core_speech_speed_slow">0.75×</string>
+    <string name="core_speech_speed_normal">1×</string>
+    <string name="core_speech_speed_fast">1.25×</string>
+    <string name="core_speech_speed_faster">1.5×</string>
+    <string name="core_speech_speed_fastest">2×</string>
 </resources>

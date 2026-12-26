@@ -70,4 +70,16 @@
     <string name="core_this_device_name_tablet">ট্যাবলেট</string>
     <string name="core_this_device_casual_name_phone">ফোন</string>
     <string name="core_this_device_casual_name_tablet">ট্যাবলেট</string>
+
+    <!-- Speech To Text (reading replies aloud) -->
+    <string name="core_speech_voice_default">সিস্টেমের ডিফল্ট</string>
+    <string name="core_speech_voice_clear">স্পষ্ট</string>
+    <string name="core_speech_voice_warm">উষ্ণ</string>
+    <string name="core_speech_voice_bright">উজ্জ্বল</string>
+    <string name="core_speech_voice_deep">গভীর</string>
+    <string name="core_speech_speed_slow">০.৭৫×</string>
+    <string name="core_speech_speed_normal">১×</string>
+    <string name="core_speech_speed_fast">১.২৫×</string>
+    <string name="core_speech_speed_faster">১.৫×</string>
+    <string name="core_speech_speed_fastest">২×</string>
 </resources>

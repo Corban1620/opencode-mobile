@@ -231,6 +231,16 @@
     <string name="settings_voice_account_key_footer">As chamadas usam sua conta OpenAI em vez de um servidor.</string>
     <string name="settings_voice_account_use_for_calls">Usar nas chamadas</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Conversão de voz em texto</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Voz</string>
+    <string name="settings_speech_to_text_speed">Velocidade</string>
+    <string name="settings_speech_to_text_preview">Ouvir voz</string>
+    <string name="settings_speech_to_text_stop">Parar prévia</string>
+    <string name="settings_speech_to_text_preview_text">Olá, é assim que o OpenCode vai ler suas respostas.</string>
+    <string name="settings_speech_to_text_footer">Toque no alto-falante ao lado de uma resposta para ouvi-la com a voz e a velocidade escolhidas aqui.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Voz</string>
     <string name="settings_voice_call_setup_header">Configuração de chamadas</string>

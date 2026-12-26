@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">تماس‌ها به‌جای سرور، از حساب OpenAI شما استفاده می‌کنند.</string>
     <string name="settings_voice_account_use_for_calls">استفاده برای تماس‌ها</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">تبدیل گفتار به متن</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">صدا</string>
+    <string name="settings_speech_to_text_speed">سرعت</string>
+    <string name="settings_speech_to_text_preview">پیش‌نمایش صدا</string>
+    <string name="settings_speech_to_text_stop">توقف پیش‌نمایش</string>
+    <string name="settings_speech_to_text_preview_text">سلام، OpenCode پاسخ‌ها را این‌طوری برایتان می‌خواند.</string>
+    <string name="settings_speech_to_text_footer">روی بلندگوی کنار هر پاسخ بزنید تا با صدا و سرعتی که اینجا انتخاب می‌کنید خوانده شود.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">صوت</string>
     <string name="settings_voice_call_setup_header">راه‌اندازی تماس</string>

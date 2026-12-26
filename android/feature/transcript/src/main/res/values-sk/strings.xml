@@ -52,6 +52,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Kopírovať odpoveď</string>
+    <string name="transcript_reply_speak_description">Prečítať odpoveď</string>
+    <string name="transcript_reply_stop_description">Zastaviť čítanie odpovede</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Chyba kopírovania</string>

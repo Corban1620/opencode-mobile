@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Αντιγραφή απάντησης</string>
+    <string name="transcript_reply_speak_description">Ανάγνωση απάντησης</string>
+    <string name="transcript_reply_stop_description">Διακοπή ανάγνωσης απάντησης</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Σφάλμα αντιγραφής</string>

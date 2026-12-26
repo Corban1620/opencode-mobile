@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">Puhelut käyttävät OpenAI-tiliäsi palvelimen sijaan.</string>
     <string name="settings_voice_account_use_for_calls">Käytä puheluissa</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Puhe tekstiksi</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Ääni</string>
+    <string name="settings_speech_to_text_speed">Nopeus</string>
+    <string name="settings_speech_to_text_preview">Kuuntele ääninäyte</string>
+    <string name="settings_speech_to_text_stop">Pysäytä ääninäyte</string>
+    <string name="settings_speech_to_text_preview_text">Hei, näin OpenCode lukee vastaukset sinulle.</string>
+    <string name="settings_speech_to_text_footer">Napauta vastauksen vieressä olevaa kaiutinta, niin kuulet sen täällä valitsemallasi äänellä ja nopeudella.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Ääni</string>
     <string name="settings_voice_call_setup_header">Puheluasetukset</string>

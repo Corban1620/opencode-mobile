@@ -51,6 +51,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Copia la risposta</string>
+    <string name="transcript_reply_speak_description">Leggi la risposta</string>
+    <string name="transcript_reply_stop_description">Interrompi la lettura della risposta</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Copia errore</string>

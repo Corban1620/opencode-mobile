@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">පිළිතුර පිටපත් කරන්න</string>
+    <string name="transcript_reply_speak_description">පිළිතුර කියවන්න</string>
+    <string name="transcript_reply_stop_description">පිළිතුර කියවීම නවත්වන්න</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">දෝෂය පිටපත් කරන්න</string>

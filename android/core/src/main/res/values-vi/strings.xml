@@ -69,4 +69,16 @@
     <string name="core_this_device_name_tablet">máy tính bảng</string>
     <string name="core_this_device_casual_name_phone">điện thoại</string>
     <string name="core_this_device_casual_name_tablet">máy tính bảng</string>
+
+    <!-- Speech To Text (reading replies aloud) -->
+    <string name="core_speech_voice_default">Mặc định của hệ thống</string>
+    <string name="core_speech_voice_clear">Rõ ràng</string>
+    <string name="core_speech_voice_warm">Trầm ấm</string>
+    <string name="core_speech_voice_bright">Tươi sáng</string>
+    <string name="core_speech_voice_deep">Trầm</string>
+    <string name="core_speech_speed_slow">0.75×</string>
+    <string name="core_speech_speed_normal">1×</string>
+    <string name="core_speech_speed_fast">1.25×</string>
+    <string name="core_speech_speed_faster">1.5×</string>
+    <string name="core_speech_speed_fastest">2×</string>
 </resources>

@@ -139,6 +139,7 @@ private fun SettingsPageContent(store: SettingsStore, page: SettingsPage) {
         SettingsPage.Models -> ModelVisibilitySettingsView(store)
         is SettingsPage.ModelProvider -> ModelVisibilityProviderView(store, page.providerID)
         SettingsPage.Voice -> VoiceSettingsView(store)
+        SettingsPage.SpeechToText -> SpeechToTextSettingsView(store)
         is SettingsPage.VoiceProvider -> VoiceProviderDetailPage(store, page.opensAccount)
         SettingsPage.VoiceAccount -> VoiceProviderAccountPage(store)
         SettingsPage.VoiceDelegator -> VoiceDelegatorSettingsPage(store)
@@ -248,6 +249,8 @@ fun SettingsPageScaffold(
 @Composable
 private fun SettingsRootPage(store: SettingsStore) {
     val voiceModeEnabled by remember { shared(SharedKeys.voiceModeEnabled).flow }.collectAsState()
+    val speechVoice by remember { shared(SharedKeys.speechVoice).flow }.collectAsState()
+    val speechSpeed by remember { shared(SharedKeys.speechSpeed).flow }.collectAsState()
     val developerMode by remember { shared(SharedKeys.developerMode).flow }.collectAsState()
     val hideModels by remember { shared(ExperimentalFeature.hideModels.key).flow }.collectAsState()
     val notificationPermission by store.observe { it.notifications.permission }
@@ -287,6 +290,16 @@ private fun SettingsRootPage(store: SettingsStore) {
                 SettingsDivider(inset = true)
                 SettingsRow(stringResource(R.string.settings_voice_title), "waveform", SettingsTint.Indigo, modifier = returnFocus.on(SettingsPage.Voice), badge = if (voiceModeEnabled) stringResource(R.string.settings_value_on) else null) {
                     push(SettingsPage.Voice)
+                }
+                SettingsDivider(inset = true)
+                SettingsRow(
+                    stringResource(R.string.settings_speech_to_text_title),
+                    "speaker.wave.2.fill",
+                    SettingsTint.Purple,
+                    value = stringResource(R.string.settings_speech_to_text_summary, speechVoice.title, speechSpeed.title),
+                    modifier = returnFocus.on(SettingsPage.SpeechToText),
+                ) {
+                    push(SettingsPage.SpeechToText)
                 }
                 if (notificationPermission != null) {
                     SettingsDivider(inset = true)

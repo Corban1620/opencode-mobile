@@ -233,6 +233,16 @@
     <string name="settings_voice_account_use_for_calls">Use for Calls</string>
 
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Speech To Text</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Voice</string>
+    <string name="settings_speech_to_text_speed">Speed</string>
+    <string name="settings_speech_to_text_preview">Preview Voice</string>
+    <string name="settings_speech_to_text_stop">Stop Preview</string>
+    <string name="settings_speech_to_text_preview_text">Hello, this is how OpenCode will read your replies.</string>
+    <string name="settings_speech_to_text_footer">Tap the speaker beside a reply to hear it with the voice and speed you pick here.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Voice</string>
     <string name="settings_voice_call_setup_header">Call Setup</string>

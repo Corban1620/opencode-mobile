@@ -49,6 +49,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">ສຳເນົາຄຳຕອບ</string>
+    <string name="transcript_reply_speak_description">ອ່ານຄຳຕອບ</string>
+    <string name="transcript_reply_stop_description">ຢຸດອ່ານຄຳຕອບ</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">ການສຳເນົາຜິດພາດ</string>

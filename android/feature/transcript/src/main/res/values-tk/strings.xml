@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Jogaby göçüriň</string>
+    <string name="transcript_reply_speak_description">Jogaby oka</string>
+    <string name="transcript_reply_stop_description">Jogaby okamagy duruz</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Ýalňyşlygy göçür</string>

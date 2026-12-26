@@ -231,6 +231,16 @@
     <string name="settings_voice_account_key_footer">שיחות משתמשות בחשבון ה-OpenAI שלך במקום בשרת.</string>
     <string name="settings_voice_account_use_for_calls">השתמש לשיחות</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">דיבור לטקסט</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">קול</string>
+    <string name="settings_speech_to_text_speed">מהירות</string>
+    <string name="settings_speech_to_text_preview">השמע דוגמה של הקול</string>
+    <string name="settings_speech_to_text_stop">עצור דוגמה</string>
+    <string name="settings_speech_to_text_preview_text">שלום, כך OpenCode יקריא את התגובות שלך.</string>
+    <string name="settings_speech_to_text_footer">הקש על הרמקול לצד תגובה כדי לשמוע אותה בקול ובמהירות שתבחר כאן.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">קול</string>
     <string name="settings_voice_call_setup_header">הגדרת שיחות</string>

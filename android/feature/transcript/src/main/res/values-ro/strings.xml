@@ -51,6 +51,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Copiază răspunsul</string>
+    <string name="transcript_reply_speak_description">Citește răspunsul</string>
+    <string name="transcript_reply_stop_description">Oprește citirea răspunsului</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Eroare la copiere</string>

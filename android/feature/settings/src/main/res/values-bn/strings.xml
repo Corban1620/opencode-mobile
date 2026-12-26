@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">কলে সার্ভারের বদলে আপনার OpenAI অ্যাকাউন্ট ব্যবহার হয়।</string>
     <string name="settings_voice_account_use_for_calls">কলে ব্যবহার করুন</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">কথা থেকে পাঠ্য</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">কণ্ঠস্বর</string>
+    <string name="settings_speech_to_text_speed">গতি</string>
+    <string name="settings_speech_to_text_preview">কণ্ঠস্বরের নমুনা শুনুন</string>
+    <string name="settings_speech_to_text_stop">নমুনা বন্ধ করুন</string>
+    <string name="settings_speech_to_text_preview_text">হ্যালো, OpenCode এভাবেই আপনার জবাবগুলো পড়ে শোনাবে।</string>
+    <string name="settings_speech_to_text_footer">এখানে বেছে নেওয়া কণ্ঠস্বর ও গতিতে শুনতে জবাবের পাশের স্পিকারে ট্যাপ করুন।</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">ভয়েস</string>
     <string name="settings_voice_call_setup_header">কল সেটআপ</string>

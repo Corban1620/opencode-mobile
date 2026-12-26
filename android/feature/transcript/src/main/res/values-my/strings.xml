@@ -49,6 +49,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">ပြန်စာကို ကူးယူပါ</string>
+    <string name="transcript_reply_speak_description">ပြန်စာကို ဖတ်ပြပါ</string>
+    <string name="transcript_reply_stop_description">ပြန်စာ ဖတ်ပြခြင်းကို ရပ်ပါ</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">မိတ္တူအမှား</string>

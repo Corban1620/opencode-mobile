@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">Anrufe nutzen dein OpenAI-Konto statt eines Servers.</string>
     <string name="settings_voice_account_use_for_calls">Für Anrufe verwenden</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Sprache zu Text</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Stimme</string>
+    <string name="settings_speech_to_text_speed">Geschwindigkeit</string>
+    <string name="settings_speech_to_text_preview">Stimme anhören</string>
+    <string name="settings_speech_to_text_stop">Hörprobe stoppen</string>
+    <string name="settings_speech_to_text_preview_text">Hallo, so liest OpenCode Antworten für dich vor.</string>
+    <string name="settings_speech_to_text_footer">Tippe auf das Lautsprechersymbol neben einer Antwort, um sie mit der hier gewählten Stimme und Geschwindigkeit anzuhören.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Sprachfunktion</string>
     <string name="settings_voice_call_setup_header">Anrufeinrichtung</string>

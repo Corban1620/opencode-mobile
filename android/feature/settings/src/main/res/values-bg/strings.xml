@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">Обажданията използват вашия акаунт в OpenAI вместо сървър.</string>
     <string name="settings_voice_account_use_for_calls">Използване за обаждания</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Реч в текст</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Глас</string>
+    <string name="settings_speech_to_text_speed">Скорост</string>
+    <string name="settings_speech_to_text_preview">Прослушване на гласа</string>
+    <string name="settings_speech_to_text_stop">Спиране на прослушването</string>
+    <string name="settings_speech_to_text_preview_text">Здравейте, така OpenCode ще чете отговорите ви.</string>
+    <string name="settings_speech_to_text_footer">Докоснете високоговорителя до отговор, за да го чуете с избраните тук глас и скорост.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Глас</string>
     <string name="settings_voice_call_setup_header">Настройка на обажданията</string>

@@ -70,4 +70,16 @@
     <string name="core_this_device_name_tablet">τάμπλετ</string>
     <string name="core_this_device_casual_name_phone">κινητό</string>
     <string name="core_this_device_casual_name_tablet">τάμπλετ</string>
+
+    <!-- Speech To Text (reading replies aloud) -->
+    <string name="core_speech_voice_default">Προεπιλογή συστήματος</string>
+    <string name="core_speech_voice_clear">Καθαρή</string>
+    <string name="core_speech_voice_warm">Ζεστή</string>
+    <string name="core_speech_voice_bright">Φωτεινή</string>
+    <string name="core_speech_voice_deep">Βαθιά</string>
+    <string name="core_speech_speed_slow">0,75×</string>
+    <string name="core_speech_speed_normal">1×</string>
+    <string name="core_speech_speed_fast">1,25×</string>
+    <string name="core_speech_speed_faster">1,5×</string>
+    <string name="core_speech_speed_fastest">2×</string>
 </resources>

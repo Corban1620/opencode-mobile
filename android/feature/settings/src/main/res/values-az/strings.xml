@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">Zənglər server əvəzinə OpenAI hesabınızdan istifadə edir.</string>
     <string name="settings_voice_account_use_for_calls">Zənglər üçün istifadə et</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Nitqdən mətnə</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Səs</string>
+    <string name="settings_speech_to_text_speed">Sürət</string>
+    <string name="settings_speech_to_text_preview">Səsi sına</string>
+    <string name="settings_speech_to_text_stop">Sınağı dayandır</string>
+    <string name="settings_speech_to_text_preview_text">Salam, OpenCode cavablarınızı belə oxuyacaq.</string>
+    <string name="settings_speech_to_text_footer">Cavabı burada seçdiyiniz səs və sürətlə dinləmək üçün yanındakı dinamikə toxunun.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Səs</string>
     <string name="settings_voice_call_setup_header">Zəng tənzimləmələri</string>

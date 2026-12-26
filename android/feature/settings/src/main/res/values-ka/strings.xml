@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">ზარები სერვერის ნაცვლად თქვენს OpenAI ანგარიშს იყენებს.</string>
     <string name="settings_voice_account_use_for_calls">ზარებისთვის გამოყენება</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">მეტყველების ტექსტად გარდაქმნა</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">ხმა</string>
+    <string name="settings_speech_to_text_speed">სიჩქარე</string>
+    <string name="settings_speech_to_text_preview">ხმის მოსმენა</string>
+    <string name="settings_speech_to_text_stop">მოსმენის შეჩერება</string>
+    <string name="settings_speech_to_text_preview_text">გამარჯობა, ასე წაიკითხავს OpenCode თქვენს პასუხებს.</string>
+    <string name="settings_speech_to_text_footer">შეეხეთ დინამიკს პასუხის გვერდით, რათა მოისმინოთ იგი აქ არჩეული ხმითა და სიჩქარით.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">ხმა</string>
     <string name="settings_voice_call_setup_header">ზარის გამართვა</string>

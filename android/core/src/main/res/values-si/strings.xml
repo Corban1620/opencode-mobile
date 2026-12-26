@@ -70,4 +70,16 @@
     <string name="core_this_device_name_tablet">ටැබ්ලටය</string>
     <string name="core_this_device_casual_name_phone">දුරකථනය</string>
     <string name="core_this_device_casual_name_tablet">ටැබ්ලටය</string>
+
+    <!-- Speech To Text (reading replies aloud) -->
+    <string name="core_speech_voice_default">පද්ධති පෙරනිමිය</string>
+    <string name="core_speech_voice_clear">පැහැදිලි</string>
+    <string name="core_speech_voice_warm">උණුසුම්</string>
+    <string name="core_speech_voice_bright">දීප්තිමත්</string>
+    <string name="core_speech_voice_deep">ගැඹුරු</string>
+    <string name="core_speech_speed_slow">0.75×</string>
+    <string name="core_speech_speed_normal">1×</string>
+    <string name="core_speech_speed_fast">1.25×</string>
+    <string name="core_speech_speed_faster">1.5×</string>
+    <string name="core_speech_speed_fastest">2×</string>
 </resources>

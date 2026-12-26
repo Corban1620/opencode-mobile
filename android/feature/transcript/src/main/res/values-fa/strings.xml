@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">کپی پاسخ</string>
+    <string name="transcript_reply_speak_description">خواندن پاسخ</string>
+    <string name="transcript_reply_stop_description">توقف خواندن پاسخ</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">کپی خطا</string>

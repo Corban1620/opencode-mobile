@@ -49,6 +49,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">ចម្លងការឆ្លើយតប</string>
+    <string name="transcript_reply_speak_description">អានការឆ្លើយតប</string>
+    <string name="transcript_reply_stop_description">ឈប់អានការឆ្លើយតប</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">ចម្លងកំហុស</string>

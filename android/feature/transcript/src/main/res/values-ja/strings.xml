@@ -49,6 +49,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">返信をコピー</string>
+    <string name="transcript_reply_speak_description">返信を読み上げる</string>
+    <string name="transcript_reply_stop_description">返信の読み上げを停止</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">エラーをコピー</string>

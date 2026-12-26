@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Kopjo përgjigjen</string>
+    <string name="transcript_reply_speak_description">Lexo përgjigjen</string>
+    <string name="transcript_reply_stop_description">Ndalo leximin e përgjigjes</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Gabim kopjimi</string>

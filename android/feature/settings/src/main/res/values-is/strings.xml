@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">Símtöl nota OpenAI-reikninginn þinn í stað netþjóns.</string>
     <string name="settings_voice_account_use_for_calls">Nota fyrir símtöl</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Tal í texta</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Rödd</string>
+    <string name="settings_speech_to_text_speed">Hraði</string>
+    <string name="settings_speech_to_text_preview">Prófa rödd</string>
+    <string name="settings_speech_to_text_stop">Stöðva prufu</string>
+    <string name="settings_speech_to_text_preview_text">Halló, svona mun OpenCode lesa svörin upphátt.</string>
+    <string name="settings_speech_to_text_footer">Pikkaðu á hátalarann við hliðina á svari til að heyra það lesið með þeirri rödd og þeim hraða sem þú velur hér.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Raddsamtöl</string>
     <string name="settings_voice_call_setup_header">Uppsetning símtala</string>

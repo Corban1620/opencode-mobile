@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Afritaðu svar</string>
+    <string name="transcript_reply_speak_description">Lesa svar</string>
+    <string name="transcript_reply_stop_description">Hætta að lesa svar</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Afritunarvilla</string>

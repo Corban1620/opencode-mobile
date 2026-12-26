@@ -235,6 +235,16 @@
     <string name="settings_voice_account_key_footer">Для звонков используется ваш аккаунт OpenAI вместо сервера.</string>
     <string name="settings_voice_account_use_for_calls">Использовать для звонков</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Речь в текст</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Голос</string>
+    <string name="settings_speech_to_text_speed">Скорость</string>
+    <string name="settings_speech_to_text_preview">Прослушать голос</string>
+    <string name="settings_speech_to_text_stop">Остановить прослушивание</string>
+    <string name="settings_speech_to_text_preview_text">Привет, так OpenCode будет читать ваши ответы.</string>
+    <string name="settings_speech_to_text_footer">Нажмите на динамик рядом с ответом, чтобы прослушать его с выбранными здесь голосом и скоростью.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Голос</string>
     <string name="settings_voice_call_setup_header">Настройка звонков</string>

@@ -70,4 +70,16 @@
     <string name="core_this_device_name_tablet">tablet</string>
     <string name="core_this_device_casual_name_phone">telefon</string>
     <string name="core_this_device_casual_name_tablet">tablet</string>
+
+    <!-- Speech To Text (reading replies aloud) -->
+    <string name="core_speech_voice_default">Sistem varsayılanı</string>
+    <string name="core_speech_voice_clear">Net</string>
+    <string name="core_speech_voice_warm">Sıcak</string>
+    <string name="core_speech_voice_bright">Parlak</string>
+    <string name="core_speech_voice_deep">Derin</string>
+    <string name="core_speech_speed_slow">0,75×</string>
+    <string name="core_speech_speed_normal">1×</string>
+    <string name="core_speech_speed_fast">1,25×</string>
+    <string name="core_speech_speed_faster">1,5×</string>
+    <string name="core_speech_speed_fastest">2×</string>
 </resources>

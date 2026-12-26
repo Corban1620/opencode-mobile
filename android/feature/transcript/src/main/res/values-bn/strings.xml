@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">জবাব কপি করুন</string>
+    <string name="transcript_reply_speak_description">জবাব পড়ুন</string>
+    <string name="transcript_reply_stop_description">জবাব পড়া বন্ধ করুন</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">কপি ত্রুটি</string>

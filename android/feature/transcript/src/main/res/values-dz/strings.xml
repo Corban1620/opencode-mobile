@@ -49,6 +49,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">ལན་འདེབས་འདྲ་བཤུས།</string>
+    <string name="transcript_reply_speak_description">ལན་འདེབས་ལྷག</string>
+    <string name="transcript_reply_stop_description">ལན་འདེབས་ལྷག་ནི་བཀག</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">འདྲ་བཤུས་འཛོལ་བ།</string>

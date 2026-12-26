@@ -70,4 +70,16 @@
     <string name="core_this_device_name_tablet">تبلت</string>
     <string name="core_this_device_casual_name_phone">گوشی</string>
     <string name="core_this_device_casual_name_tablet">تبلت</string>
+
+    <!-- Speech To Text (reading replies aloud) -->
+    <string name="core_speech_voice_default">پیش‌فرض سیستم</string>
+    <string name="core_speech_voice_clear">شفاف</string>
+    <string name="core_speech_voice_warm">گرم</string>
+    <string name="core_speech_voice_bright">روشن</string>
+    <string name="core_speech_voice_deep">بم</string>
+    <string name="core_speech_speed_slow">۰.۷۵×</string>
+    <string name="core_speech_speed_normal">۱×</string>
+    <string name="core_speech_speed_fast">۱.۲۵×</string>
+    <string name="core_speech_speed_faster">۱.۵×</string>
+    <string name="core_speech_speed_fastest">۲×</string>
 </resources>

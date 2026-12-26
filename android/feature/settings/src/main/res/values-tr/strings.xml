@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">Aramalar sunucu yerine OpenAI hesabınızı kullanır.</string>
     <string name="settings_voice_account_use_for_calls">Aramalar için kullan</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Sesi metne dönüştürme</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Ses</string>
+    <string name="settings_speech_to_text_speed">Hız</string>
+    <string name="settings_speech_to_text_preview">Sesi dinle</string>
+    <string name="settings_speech_to_text_stop">Önizlemeyi durdur</string>
+    <string name="settings_speech_to_text_preview_text">Merhaba, OpenCode yanıtlarınızı bu şekilde okuyacak.</string>
+    <string name="settings_speech_to_text_footer">Bir yanıtı burada seçtiğiniz ses ve hızla dinlemek için yanındaki hoparlöre dokunun.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Ses</string>
     <string name="settings_voice_call_setup_header">Arama ayarları</string>

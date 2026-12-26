@@ -51,6 +51,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Копирај одговор</string>
+    <string name="transcript_reply_speak_description">Прочитај одговор</string>
+    <string name="transcript_reply_stop_description">Заустави читање одговора</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Копирај грешку</string>

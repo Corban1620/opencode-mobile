@@ -223,6 +223,16 @@
     <string name="settings_voice_account_key_footer">བོད་བརྡ་ཚུ་གིས་སར་བར་གྱི་ཚབ་ལུ་ ཁྱོད་ཀྱི་ OpenAI རྩིས་ཁྲ་ལག་ལེན་འཐབ་ཨིན།</string>
     <string name="settings_voice_account_use_for_calls">བོད་བརྡའི་དོན་ལུ་ལག་ལེན་འཐབ།</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">སྐད་ལས་ཡིག་གུར་བསྒྱུར་ནི།</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">སྐད།</string>
+    <string name="settings_speech_to_text_speed">མགྱོགས་ཚད།</string>
+    <string name="settings_speech_to_text_preview">སྐད་ཉན་བལྟ།</string>
+    <string name="settings_speech_to_text_stop">ཉན་བལྟ་ནི་བཀག</string>
+    <string name="settings_speech_to_text_preview_text">ཀུན་བཟང་། OpenCode གིས་ ཁྱོད་ཀྱི་ལན་ཚུ་ འདི་སྦེ་ལྷག་འོང་།</string>
+    <string name="settings_speech_to_text_footer">ནཱ་ལུ་གདམ་མི་སྐད་དང་མགྱོགས་ཚད་ནང་ཉན་ནིའི་དོན་ལུ་ ལན་འདེབས་ཀྱི་ཟུར་ཁའི་སྒྲ་སྐྱེད་ལུ་ཨེབ།</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">སྐད།</string>
     <string name="settings_voice_call_setup_header">བོད་བརྡའི་གཞི་སྒྲིག</string>

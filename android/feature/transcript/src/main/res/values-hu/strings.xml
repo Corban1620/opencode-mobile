@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Válasz másolása</string>
+    <string name="transcript_reply_speak_description">Válasz felolvasása</string>
+    <string name="transcript_reply_stop_description">Válasz felolvasásának leállítása</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Másolási hiba</string>

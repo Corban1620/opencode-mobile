@@ -49,6 +49,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">複製回覆</string>
+    <string name="transcript_reply_speak_description">朗讀回覆</string>
+    <string name="transcript_reply_stop_description">停止朗讀回覆</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">複製錯誤</string>

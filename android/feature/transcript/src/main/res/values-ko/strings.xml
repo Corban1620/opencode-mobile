@@ -49,6 +49,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">응답 복사</string>
+    <string name="transcript_reply_speak_description">응답 읽어주기</string>
+    <string name="transcript_reply_stop_description">응답 읽어주기 중지</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">오류 복사</string>

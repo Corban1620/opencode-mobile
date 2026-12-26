@@ -47,6 +47,8 @@ sealed interface SettingsPage {
     /** Settings › Models › one provider (`ModelVisibilityProviderView`). */
     data class ModelProvider(val providerID: String) : SettingsPage
     data object Voice : SettingsPage
+    /** Settings › Speech To Text: voice and speed for reading replies aloud. */
+    data object SpeechToText : SettingsPage
     /** Settings › Voice › Voice Provider; [opensAccount] pushes Your Account over it. */
     data class VoiceProvider(val opensAccount: Boolean = false) : SettingsPage
     /** Settings › Voice › Voice Provider › API Key. */

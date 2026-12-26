@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">کالز سرور کے بجائے آپ کا OpenAI اکاؤنٹ استعمال کرتی ہیں۔</string>
     <string name="settings_voice_account_use_for_calls">کالز کے لیے استعمال کریں</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">آواز سے متن</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">آواز</string>
+    <string name="settings_speech_to_text_speed">رفتار</string>
+    <string name="settings_speech_to_text_preview">آواز کا پیش منظر سنیں</string>
+    <string name="settings_speech_to_text_stop">پیش منظر روکیں</string>
+    <string name="settings_speech_to_text_preview_text">ہیلو، OpenCode آپ کے جوابات اس طرح پڑھ کر سنائے گا۔</string>
+    <string name="settings_speech_to_text_footer">یہاں منتخب کردہ آواز اور رفتار کے ساتھ جواب سننے کے لیے اس کے ساتھ موجود اسپیکر پر ٹیپ کریں۔</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">آواز</string>
     <string name="settings_voice_call_setup_header">کال سیٹ اپ</string>

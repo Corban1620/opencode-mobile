@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">जवाब कॉपी करें</string>
+    <string name="transcript_reply_speak_description">जवाब पढ़कर सुनाएँ</string>
+    <string name="transcript_reply_stop_description">जवाब सुनाना रोकें</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">त्रुटि कॉपी करें</string>

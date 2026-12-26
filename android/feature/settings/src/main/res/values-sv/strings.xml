@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">Samtal använder ditt OpenAI-konto i stället för en server.</string>
     <string name="settings_voice_account_use_for_calls">Använd för samtal</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">Tal till text</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">Röst</string>
+    <string name="settings_speech_to_text_speed">Hastighet</string>
+    <string name="settings_speech_to_text_preview">Provlyssna på röst</string>
+    <string name="settings_speech_to_text_stop">Stoppa provlyssning</string>
+    <string name="settings_speech_to_text_preview_text">Hej, så här kommer OpenCode att läsa upp dina svar.</string>
+    <string name="settings_speech_to_text_footer">Tryck på högtalaren bredvid ett svar för att höra det med rösten och hastigheten du väljer här.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">Röst</string>
     <string name="settings_voice_call_setup_header">Samtalsinställningar</string>

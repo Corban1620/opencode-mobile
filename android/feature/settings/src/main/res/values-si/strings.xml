@@ -227,6 +227,16 @@
     <string name="settings_voice_account_key_footer">ඇමතුම් සඳහා සේවාදායකයක් වෙනුවට ඔබේ OpenAI ගිණුම භාවිත කරයි.</string>
     <string name="settings_voice_account_use_for_calls">ඇමතුම් සඳහා භාවිත කරන්න</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">හඬින් පෙළට</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">හඬ</string>
+    <string name="settings_speech_to_text_speed">වේගය</string>
+    <string name="settings_speech_to_text_preview">හඬ අසා බලන්න</string>
+    <string name="settings_speech_to_text_stop">අසා බැලීම නවත්වන්න</string>
+    <string name="settings_speech_to_text_preview_text">ආයුබෝවන්, OpenCode ඔබේ පිළිතුරු කියවන්නේ මෙලෙසයි.</string>
+    <string name="settings_speech_to_text_footer">ඔබ මෙහි තෝරන හඬින් සහ වේගයෙන් පිළිතුරක් ඇසීමට ඒ අසල ඇති ස්පීකරය තට්ටු කරන්න.</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">හඬ</string>
     <string name="settings_voice_call_setup_header">ඇමතුම් සැකසුම</string>

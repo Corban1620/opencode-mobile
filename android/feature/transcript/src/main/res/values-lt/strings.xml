@@ -52,6 +52,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Kopijuoti atsakymą</string>
+    <string name="transcript_reply_speak_description">Skaityti atsakymą</string>
+    <string name="transcript_reply_stop_description">Stabdyti atsakymo skaitymą</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Kopijavimo klaida</string>

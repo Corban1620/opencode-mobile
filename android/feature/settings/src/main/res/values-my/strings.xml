@@ -223,6 +223,16 @@
     <string name="settings_voice_account_key_footer">ခေါ်ဆိုမှုများအတွက် ဆာဗာအစား သင့် OpenAI အကောင့်ကို သုံးမည်။</string>
     <string name="settings_voice_account_use_for_calls">ခေါ်ဆိုမှုများအတွက် သုံးပါ</string>
 
+    <!-- Speech To Text -->
+    <string name="settings_speech_to_text_title">စကားပြောမှ စာသားသို့</string>
+    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
+    <string name="settings_speech_to_text_voice">အသံ</string>
+    <string name="settings_speech_to_text_speed">အမြန်နှုန်း</string>
+    <string name="settings_speech_to_text_preview">နမူနာအသံ နားထောင်ပါ</string>
+    <string name="settings_speech_to_text_stop">နမူနာအသံကို ရပ်ပါ</string>
+    <string name="settings_speech_to_text_preview_text">မင်္ဂလာပါ၊ OpenCode က သင့်ပြန်စာများကို ဒီလိုအသံဖြင့် ဖတ်ပြပါမည်။</string>
+    <string name="settings_speech_to_text_footer">ဒီမှာ ရွေးထားသည့် အသံနှင့် အမြန်နှုန်းဖြင့် နားထောင်ရန် ပြန်စာဘေးရှိ စပီကာပုံကို နှိပ်ပါ။</string>
+
     <!-- Voice -->
     <string name="settings_voice_title">အသံ</string>
     <string name="settings_voice_call_setup_header">ခေါ်ဆိုမှု ဆက်တင်</string>

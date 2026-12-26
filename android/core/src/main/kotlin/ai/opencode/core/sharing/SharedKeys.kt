@@ -1,6 +1,8 @@
 package ai.opencode.core.sharing
 
 import ai.opencode.core.R
+import ai.opencode.core.speech.SpeechSpeed
+import ai.opencode.core.speech.SpeechVoice
 import ai.opencode.core.strings.localized
 import androidx.annotation.StringRes
 import java.time.Instant
@@ -140,6 +142,12 @@ object SharedKeys {
 
     /** Settings › Sessions › Start In: where a new session that names no folder starts. */
     val newSessionStart = SharedKey.appStorage("new-session-start", NewSessionStart.DefaultDirectory)
+
+    /** Settings › Speech To Text › Voice used when reading a reply aloud. */
+    val speechVoice = SharedKey.appStorage("speech-to-text-voice", SpeechVoice.Default)
+
+    /** Settings › Speech To Text › Speed used when reading a reply aloud. */
+    val speechSpeed = SharedKey.appStorage("speech-to-text-speed", SpeechSpeed.Normal)
 }
 
 /** Settings › Sessions › Start In. */

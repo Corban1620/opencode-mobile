@@ -70,4 +70,16 @@
     <string name="core_this_device_name_tablet">таблет</string>
     <string name="core_this_device_casual_name_phone">телефон</string>
     <string name="core_this_device_casual_name_tablet">таблет</string>
+
+    <!-- Speech To Text (reading replies aloud) -->
+    <string name="core_speech_voice_default">Стандардно за системот</string>
+    <string name="core_speech_voice_clear">Јасен</string>
+    <string name="core_speech_voice_warm">Топол</string>
+    <string name="core_speech_voice_bright">Светол</string>
+    <string name="core_speech_voice_deep">Длабок</string>
+    <string name="core_speech_speed_slow">0,75×</string>
+    <string name="core_speech_speed_normal">1×</string>
+    <string name="core_speech_speed_fast">1,25×</string>
+    <string name="core_speech_speed_faster">1,5×</string>
+    <string name="core_speech_speed_fastest">2×</string>
 </resources>

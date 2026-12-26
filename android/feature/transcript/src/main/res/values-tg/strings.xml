@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Ҷавобро нусхабардорӣ кунед</string>
+    <string name="transcript_reply_speak_description">Ҷавобро хонед</string>
+    <string name="transcript_reply_stop_description">Хондани ҷавобро қатъ кунед</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Хатогии нусхабардорӣ</string>

@@ -52,6 +52,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Копіювати відповідь</string>
+    <string name="transcript_reply_speak_description">Озвучити відповідь</string>
+    <string name="transcript_reply_stop_description">Зупинити озвучування відповіді</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Копіювати помилку</string>

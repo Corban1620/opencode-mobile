@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">جواب کاپی کریں</string>
+    <string name="transcript_reply_speak_description">جواب پڑھیں</string>
+    <string name="transcript_reply_stop_description">جواب پڑھنا روکیں</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">خرابی کاپی کریں</string>

@@ -15,6 +15,9 @@ import ai.opencode.core.sharing.allExperimentsSkips
 import ai.opencode.core.sharing.restoreFromAll
 import ai.opencode.core.sharing.shared
 import ai.opencode.core.sharing.switchAllOn
+import ai.opencode.core.speech.SpeechSpeed
+import ai.opencode.core.speech.SpeechSynthesisClient
+import ai.opencode.core.speech.SpeechVoice
 import ai.opencode.core.sound.SoundEffect
 import ai.opencode.core.sound.SoundEffectsClient
 import ai.opencode.core.sound.soundEffectsSend
@@ -22,6 +25,7 @@ import ai.opencode.core.sound.soundEffectsVolume
 import ai.opencode.core.store.Effect
 import ai.opencode.core.store.Reduced
 import ai.opencode.core.store.Reducer
+import ai.opencode.core.strings.localized
 import ai.opencode.core.ui.AppTheme
 import ai.opencode.core.ui.AppearanceColorScheme
 import ai.opencode.core.ui.ThemeSharedKeys
@@ -98,12 +102,17 @@ class HomeSettingsFeature : Reducer<HomeSettingsFeature.State, HomeSettingsFeatu
         data class SessionListShowsOpenChanged(val on: Boolean) : Action
         data class SessionListGroupingChanged(val grouping: SessionListGrouping) : Action
         data class SessionListServerShownChanged(val serverID: String, val on: Boolean) : Action
+        data class SpeechVoiceChanged(val voice: SpeechVoice) : Action
+        data class SpeechSpeedChanged(val speed: SpeechSpeed) : Action
+        data object SpeechPreviewTapped : Action
+        data object SpeechStopTapped : Action
     }
 
     private val haptics by Dependency(HapticsClient)
     private val appLanguage by Dependency(AppLanguageClient)
     private val serverVoice by Dependency(ServerVoiceClient)
     private val soundEffects by Dependency(SoundEffectsClient)
+    private val speech by Dependency(SpeechSynthesisClient)
 
     private fun <T> setShared(key: SharedKey<T>, next: T): Boolean {
         val current = shared(key)
@@ -241,6 +250,18 @@ class HomeSettingsFeature : Reducer<HomeSettingsFeature.State, HomeSettingsFeatu
                 val hidden = shared(SharedKeys.sessionListHiddenServerIDs).value
                 setShared(SharedKeys.sessionListHiddenServerIDs, if (action.on) hidden - action.serverID else hidden + action.serverID)
             }
+            is Action.SpeechVoiceChanged -> if (setShared(SharedKeys.speechVoice, action.voice)) speech.stop()
+            is Action.SpeechSpeedChanged -> if (setShared(SharedKeys.speechSpeed, action.speed)) speech.stop()
+            Action.SpeechPreviewTapped -> {
+                haptics.play(Haptic.tap)
+                speech.speak(
+                    localized(R.string.settings_speech_to_text_preview_text),
+                    key = "settings-preview",
+                    voice = shared(SharedKeys.speechVoice).value,
+                    speed = shared(SharedKeys.speechSpeed).value,
+                )
+            }
+            Action.SpeechStopTapped -> speech.stop()
         }
         return Reduced(state, Effect.none())
     }

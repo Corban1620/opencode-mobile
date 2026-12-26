@@ -50,6 +50,8 @@
 
     <!-- Reply actions -->
     <string name="transcript_reply_copy_description">Kopiera svaret</string>
+    <string name="transcript_reply_speak_description">Läs upp svaret</string>
+    <string name="transcript_reply_stop_description">Sluta läsa upp svaret</string>
 
     <!-- Run errors and undo -->
     <string name="transcript_run_error_copy">Kopiera felet</string>

@@ -223,15 +223,15 @@
     <string name="settings_voice_account_key_footer">Panggilan menggunakan akaun OpenAI anda dan bukannya pelayan.</string>
     <string name="settings_voice_account_use_for_calls">Gunakan untuk panggilan</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Pertuturan ke teks</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Suara</string>
-    <string name="settings_speech_to_text_speed">Kelajuan</string>
-    <string name="settings_speech_to_text_preview">Pratonton suara</string>
-    <string name="settings_speech_to_text_stop">Henti pratonton</string>
-    <string name="settings_speech_to_text_preview_text">Helo, beginilah cara OpenCode akan membacakan balasan anda.</string>
-    <string name="settings_speech_to_text_footer">Ketik ikon pembesar suara di sebelah balasan untuk mendengarnya dengan suara dan kelajuan yang anda pilih di sini.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Teks ke pertuturan</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Suara</string>
+    <string name="settings_text_to_speech_speed">Kelajuan</string>
+    <string name="settings_text_to_speech_preview">Pratonton suara</string>
+    <string name="settings_text_to_speech_stop">Henti pratonton</string>
+    <string name="settings_text_to_speech_preview_text">Helo, beginilah cara OpenCode akan membacakan balasan anda.</string>
+    <string name="settings_text_to_speech_footer">Ketik ikon pembesar suara di sebelah balasan untuk mendengarnya dengan suara dan kelajuan yang anda pilih di sini.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Suara</string>

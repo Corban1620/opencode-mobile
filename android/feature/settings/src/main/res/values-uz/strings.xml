@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Qo‘ng‘iroqlar server o‘rniga OpenAI hisobingizdan foydalanadi.</string>
     <string name="settings_voice_account_use_for_calls">Qo‘ng‘iroqlar uchun ishlatish</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Nutqdan matnga</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Ovoz</string>
-    <string name="settings_speech_to_text_speed">Tezlik</string>
-    <string name="settings_speech_to_text_preview">Ovoz namunasini tinglash</string>
-    <string name="settings_speech_to_text_stop">Namunani to‘xtatish</string>
-    <string name="settings_speech_to_text_preview_text">Salom, OpenCode javoblaringizni mana shunday o‘qib beradi.</string>
-    <string name="settings_speech_to_text_footer">Javobni shu yerda tanlangan ovoz va tezlikda tinglash uchun yonidagi karnay belgisini bosing.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Matndan nutqqa</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Ovoz</string>
+    <string name="settings_text_to_speech_speed">Tezlik</string>
+    <string name="settings_text_to_speech_preview">Ovoz namunasini tinglash</string>
+    <string name="settings_text_to_speech_stop">Namunani to‘xtatish</string>
+    <string name="settings_text_to_speech_preview_text">Salom, OpenCode javoblaringizni mana shunday o‘qib beradi.</string>
+    <string name="settings_text_to_speech_footer">Javobni shu yerda tanlangan ovoz va tezlikda tinglash uchun yonidagi karnay belgisini bosing.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Ovoz</string>

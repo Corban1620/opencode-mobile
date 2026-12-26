@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">A hívások kiszolgáló helyett az Ön OpenAI-fiókját használják.</string>
     <string name="settings_voice_account_use_for_calls">Használat hívásokhoz</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Beszédfelismerés</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Hang</string>
-    <string name="settings_speech_to_text_speed">Sebesség</string>
-    <string name="settings_speech_to_text_preview">Hangminta lejátszása</string>
-    <string name="settings_speech_to_text_stop">Hangminta leállítása</string>
-    <string name="settings_speech_to_text_preview_text">Üdvözöljük! Az OpenCode így fogja felolvasni a válaszokat.</string>
-    <string name="settings_speech_to_text_footer">Koppintson a válasz melletti hangszóróra, hogy az itt kiválasztott hanggal és sebességgel hallgassa meg.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Szövegfelolvasás</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Hang</string>
+    <string name="settings_text_to_speech_speed">Sebesség</string>
+    <string name="settings_text_to_speech_preview">Hangminta lejátszása</string>
+    <string name="settings_text_to_speech_stop">Hangminta leállítása</string>
+    <string name="settings_text_to_speech_preview_text">Üdvözöljük! Az OpenCode így fogja felolvasni a válaszokat.</string>
+    <string name="settings_text_to_speech_footer">Koppintson a válasz melletti hangszóróra, hogy az itt kiválasztott hanggal és sebességgel hallgassa meg.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Hang</string>

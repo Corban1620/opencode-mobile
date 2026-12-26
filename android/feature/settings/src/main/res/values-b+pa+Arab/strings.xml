@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">کالاں سرور دی بجائے تہاڈا OpenAI اکاؤنٹ ورتدیاں نیں۔</string>
     <string name="settings_voice_account_use_for_calls">کالاں لئی ورتو</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">آواز توں متن</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">آواز</string>
-    <string name="settings_speech_to_text_speed">رفتار</string>
-    <string name="settings_speech_to_text_preview">آواز دا پیش نظارہ سنو</string>
-    <string name="settings_speech_to_text_stop">پیش نظارہ روکو</string>
-    <string name="settings_speech_to_text_preview_text">سلام، OpenCode تہاڈے جواباں نوں انج پڑھ کے سناوے گا۔</string>
-    <string name="settings_speech_to_text_footer">ایتھے چنی آواز تے رفتار نال جواب سنن لئی، جواب دے نال بنے سپیکر تے ٹیپ کرو۔</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">متن توں آواز</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">آواز</string>
+    <string name="settings_text_to_speech_speed">رفتار</string>
+    <string name="settings_text_to_speech_preview">آواز دا پیش نظارہ سنو</string>
+    <string name="settings_text_to_speech_stop">پیش نظارہ روکو</string>
+    <string name="settings_text_to_speech_preview_text">سلام، OpenCode تہاڈے جواباں نوں انج پڑھ کے سناوے گا۔</string>
+    <string name="settings_text_to_speech_footer">ایتھے چنی آواز تے رفتار نال جواب سنن لئی، جواب دے نال بنے سپیکر تے ٹیپ کرو۔</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">آواز</string>

@@ -223,15 +223,15 @@
     <string name="settings_voice_account_key_footer">ການໂທໃຊ້ບັນຊີ OpenAI ຂອງເຈົ້າແທນເຊີບເວີ.</string>
     <string name="settings_voice_account_use_for_calls">ໃຊ້ສຳລັບການໂທ</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">ແປງສຽງເປັນຂໍ້ຄວາມ</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">ສຽງ</string>
-    <string name="settings_speech_to_text_speed">ຄວາມໄວ</string>
-    <string name="settings_speech_to_text_preview">ຟັງຕົວຢ່າງສຽງ</string>
-    <string name="settings_speech_to_text_stop">ຢຸດຕົວຢ່າງສຽງ</string>
-    <string name="settings_speech_to_text_preview_text">ສະບາຍດີ, ນີ້ແມ່ນສຽງທີ່ OpenCode ຈະໃຊ້ອ່ານຄຳຕອບໃຫ້ເຈົ້າຟັງ.</string>
-    <string name="settings_speech_to_text_footer">ແຕະຮູບລຳໂພງທາງຂ້າງຄຳຕອບເພື່ອຟັງດ້ວຍສຽງ ແລະ ຄວາມໄວທີ່ເຈົ້າເລືອກໄວ້ບ່ອນນີ້.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">ແປງຂໍ້ຄວາມເປັນສຽງ</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">ສຽງ</string>
+    <string name="settings_text_to_speech_speed">ຄວາມໄວ</string>
+    <string name="settings_text_to_speech_preview">ຟັງຕົວຢ່າງສຽງ</string>
+    <string name="settings_text_to_speech_stop">ຢຸດຕົວຢ່າງສຽງ</string>
+    <string name="settings_text_to_speech_preview_text">ສະບາຍດີ, ນີ້ແມ່ນສຽງທີ່ OpenCode ຈະໃຊ້ອ່ານຄຳຕອບໃຫ້ເຈົ້າຟັງ.</string>
+    <string name="settings_text_to_speech_footer">ແຕະຮູບລຳໂພງທາງຂ້າງຄຳຕອບເພື່ອຟັງດ້ວຍສຽງ ແລະ ຄວາມໄວທີ່ເຈົ້າເລືອກໄວ້ບ່ອນນີ້.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">ສຽງ</string>

@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Повиците ја користат твојата OpenAI сметка наместо сервер.</string>
     <string name="settings_voice_account_use_for_calls">Користи за повици</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Говор во текст</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Глас</string>
-    <string name="settings_speech_to_text_speed">Брзина</string>
-    <string name="settings_speech_to_text_preview">Преслушај го гласот</string>
-    <string name="settings_speech_to_text_stop">Запри преслушување</string>
-    <string name="settings_speech_to_text_preview_text">Здраво, вака OpenCode ќе ги чита одговорите.</string>
-    <string name="settings_speech_to_text_footer">Допри го звучникот до одговорот за да го слушнеш со гласот и брзината избрани тука.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Текст во говор</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Глас</string>
+    <string name="settings_text_to_speech_speed">Брзина</string>
+    <string name="settings_text_to_speech_preview">Преслушај го гласот</string>
+    <string name="settings_text_to_speech_stop">Запри преслушување</string>
+    <string name="settings_text_to_speech_preview_text">Здраво, вака OpenCode ќе ги чита одговорите.</string>
+    <string name="settings_text_to_speech_footer">Допри го звучникот до одговорот за да го слушнеш со гласот и брзината избрани тука.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Глас</string>

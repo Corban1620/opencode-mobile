@@ -87,7 +87,7 @@ object ReplyCopyGlyph {
 
 /**
  * Under a finished reply: copy the whole reply as Markdown, or read it aloud with the saved
- * Speech To Text voice and speed. The reply's texts are parsed and serialized at tap time;
+ * Text To Speech voice and speed. The reply's texts are parsed and serialized at tap time;
  * `SessionFeature` plays `.tap` and writes the clipboard for `TranscriptAction.CopyTextTapped`,
  * as on iOS.
  */

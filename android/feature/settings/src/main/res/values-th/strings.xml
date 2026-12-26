@@ -223,15 +223,15 @@
     <string name="settings_voice_account_key_footer">การโทรใช้บัญชี OpenAI ของคุณแทนเซิร์ฟเวอร์</string>
     <string name="settings_voice_account_use_for_calls">ใช้สำหรับการโทร</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">แปลงเสียงพูดเป็นข้อความ</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">เสียง</string>
-    <string name="settings_speech_to_text_speed">ความเร็ว</string>
-    <string name="settings_speech_to_text_preview">ฟังตัวอย่างเสียง</string>
-    <string name="settings_speech_to_text_stop">หยุดตัวอย่างเสียง</string>
-    <string name="settings_speech_to_text_preview_text">สวัสดี OpenCode จะอ่านคำตอบของคุณแบบนี้</string>
-    <string name="settings_speech_to_text_footer">แตะปุ่มลำโพงข้างคำตอบเพื่อฟังด้วยเสียงและความเร็วที่เลือกไว้ที่นี่</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">แปลงข้อความเป็นเสียงพูด</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">เสียง</string>
+    <string name="settings_text_to_speech_speed">ความเร็ว</string>
+    <string name="settings_text_to_speech_preview">ฟังตัวอย่างเสียง</string>
+    <string name="settings_text_to_speech_stop">หยุดตัวอย่างเสียง</string>
+    <string name="settings_text_to_speech_preview_text">สวัสดี OpenCode จะอ่านคำตอบของคุณแบบนี้</string>
+    <string name="settings_text_to_speech_footer">แตะปุ่มลำโพงข้างคำตอบเพื่อฟังด้วยเสียงและความเร็วที่เลือกไว้ที่นี่</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">เสียง</string>

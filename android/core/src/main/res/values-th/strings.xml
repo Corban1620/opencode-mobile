@@ -70,7 +70,7 @@
     <string name="core_this_device_casual_name_phone">มือถือ</string>
     <string name="core_this_device_casual_name_tablet">แท็บเล็ต</string>
 
-    <!-- Speech To Text (reading replies aloud) -->
+    <!-- Text To Speech (reading replies aloud) -->
     <string name="core_speech_voice_default">ค่าเริ่มต้นของระบบ</string>
     <string name="core_speech_voice_clear">ชัดเจน</string>
     <string name="core_speech_voice_warm">อบอุ่น</string>

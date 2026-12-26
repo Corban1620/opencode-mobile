@@ -231,15 +231,15 @@
     <string name="settings_voice_account_key_footer">Zvaniem izmanto tavu OpenAI kontu, nevis serveri.</string>
     <string name="settings_voice_account_use_for_calls">Izmantot zvaniem</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Runas pārveide tekstā</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Balss</string>
-    <string name="settings_speech_to_text_speed">Ātrums</string>
-    <string name="settings_speech_to_text_preview">Noklausīties balss paraugu</string>
-    <string name="settings_speech_to_text_stop">Apturēt paraugu</string>
-    <string name="settings_speech_to_text_preview_text">Sveiki, šādi OpenCode nolasīs atbildes.</string>
-    <string name="settings_speech_to_text_footer">Pieskaries skaļruņa ikonai pie atbildes, lai dzirdētu to šeit izvēlētajā balsī un ātrumā.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Teksta pārveide runā</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Balss</string>
+    <string name="settings_text_to_speech_speed">Ātrums</string>
+    <string name="settings_text_to_speech_preview">Noklausīties balss paraugu</string>
+    <string name="settings_text_to_speech_stop">Apturēt paraugu</string>
+    <string name="settings_text_to_speech_preview_text">Sveiki, šādi OpenCode nolasīs atbildes.</string>
+    <string name="settings_text_to_speech_footer">Pieskaries skaļruņa ikonai pie atbildes, lai dzirdētu to šeit izvēlētajā balsī un ātrumā.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Balss</string>

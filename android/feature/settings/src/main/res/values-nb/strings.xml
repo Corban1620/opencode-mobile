@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Samtaler bruker OpenAI-kontoen din i stedet for en server.</string>
     <string name="settings_voice_account_use_for_calls">Bruk til samtaler</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Tale til tekst</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Stemme</string>
-    <string name="settings_speech_to_text_speed">Hastighet</string>
-    <string name="settings_speech_to_text_preview">Prøvelytt til stemme</string>
-    <string name="settings_speech_to_text_stop">Stopp prøvelytting</string>
-    <string name="settings_speech_to_text_preview_text">Hei, slik vil OpenCode lese opp svarene dine.</string>
-    <string name="settings_speech_to_text_footer">Trykk på høyttaleren ved siden av et svar for å høre det med stemmen og hastigheten du velger her.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Tekst til tale</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Stemme</string>
+    <string name="settings_text_to_speech_speed">Hastighet</string>
+    <string name="settings_text_to_speech_preview">Prøvelytt til stemme</string>
+    <string name="settings_text_to_speech_stop">Stopp prøvelytting</string>
+    <string name="settings_text_to_speech_preview_text">Hei, slik vil OpenCode lese opp svarene dine.</string>
+    <string name="settings_text_to_speech_footer">Trykk på høyttaleren ved siden av et svar for å høre det med stemmen og hastigheten du velger her.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Tale</string>

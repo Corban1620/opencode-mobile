@@ -71,7 +71,7 @@
     <string name="core_this_device_casual_name_phone">ފޯނު</string>
     <string name="core_this_device_casual_name_tablet">ޓެބްލެޓް</string>
 
-    <!-- Speech To Text (reading replies aloud) -->
+    <!-- Text To Speech (reading replies aloud) -->
     <string name="core_speech_voice_default">ސިސްޓަމް ޑީފޯލްޓް</string>
     <string name="core_speech_voice_clear">ސާފު</string>
     <string name="core_speech_voice_warm">ހިތްގައިމު</string>

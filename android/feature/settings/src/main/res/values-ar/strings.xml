@@ -243,15 +243,15 @@
     <string name="settings_voice_account_key_footer">تستخدم المكالمات حسابك في OpenAI بدلًا من خادم.</string>
     <string name="settings_voice_account_use_for_calls">استخدام للمكالمات</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">تحويل الكلام إلى نص</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">الصوت</string>
-    <string name="settings_speech_to_text_speed">السرعة</string>
-    <string name="settings_speech_to_text_preview">معاينة الصوت</string>
-    <string name="settings_speech_to_text_stop">إيقاف المعاينة</string>
-    <string name="settings_speech_to_text_preview_text">مرحبًا، هكذا سيقرأ OpenCode ردودك.</string>
-    <string name="settings_speech_to_text_footer">انقر على مكبر الصوت بجانب أي رد لسماعه بالصوت والسرعة اللذين تختارهما هنا.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">تحويل النص إلى كلام</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">الصوت</string>
+    <string name="settings_text_to_speech_speed">السرعة</string>
+    <string name="settings_text_to_speech_preview">معاينة الصوت</string>
+    <string name="settings_text_to_speech_stop">إيقاف المعاينة</string>
+    <string name="settings_text_to_speech_preview_text">مرحبًا، هكذا سيقرأ OpenCode ردودك.</string>
+    <string name="settings_text_to_speech_footer">انقر على مكبر الصوت بجانب أي رد لسماعه بالصوت والسرعة اللذين تختارهما هنا.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">الصوت</string>

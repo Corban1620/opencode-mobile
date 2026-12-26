@@ -235,15 +235,15 @@
     <string name="settings_voice_account_key_footer">Hovory používajú váš účet OpenAI namiesto servera.</string>
     <string name="settings_voice_account_use_for_calls">Použiť na hovory</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Prevod reči na text</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Hlas</string>
-    <string name="settings_speech_to_text_speed">Rýchlosť</string>
-    <string name="settings_speech_to_text_preview">Prehrať ukážku hlasu</string>
-    <string name="settings_speech_to_text_stop">Zastaviť ukážku</string>
-    <string name="settings_speech_to_text_preview_text">Ahoj, takto vám bude OpenCode čítať odpovede.</string>
-    <string name="settings_speech_to_text_footer">Ťuknutím na reproduktor vedľa odpovede si ju vypočujete s hlasom a rýchlosťou, ktoré si tu vyberiete.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Prevod textu na reč</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Hlas</string>
+    <string name="settings_text_to_speech_speed">Rýchlosť</string>
+    <string name="settings_text_to_speech_preview">Prehrať ukážku hlasu</string>
+    <string name="settings_text_to_speech_stop">Zastaviť ukážku</string>
+    <string name="settings_text_to_speech_preview_text">Ahoj, takto vám bude OpenCode čítať odpovede.</string>
+    <string name="settings_text_to_speech_footer">Ťuknutím na reproduktor vedľa odpovede si ju vypočujete s hlasom a rýchlosťou, ktoré si tu vyberiete.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Hlas</string>

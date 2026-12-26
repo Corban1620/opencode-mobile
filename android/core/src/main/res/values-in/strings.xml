@@ -70,7 +70,7 @@
     <string name="core_this_device_casual_name_phone">ponsel</string>
     <string name="core_this_device_casual_name_tablet">tablet</string>
 
-    <!-- Speech To Text (reading replies aloud) -->
+    <!-- Text To Speech (reading replies aloud) -->
     <string name="core_speech_voice_default">Bawaan sistem</string>
     <string name="core_speech_voice_clear">Jernih</string>
     <string name="core_speech_voice_warm">Hangat</string>

@@ -231,15 +231,15 @@
     <string name="settings_voice_account_key_footer">Les trucades fan servir el teu compte d\'OpenAI en lloc d\'un servidor.</string>
     <string name="settings_voice_account_use_for_calls">Fes servir per a trucades</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Veu a text</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Veu</string>
-    <string name="settings_speech_to_text_speed">Velocitat</string>
-    <string name="settings_speech_to_text_preview">Escolta la veu</string>
-    <string name="settings_speech_to_text_stop">Atura la mostra</string>
-    <string name="settings_speech_to_text_preview_text">Hola, així és com OpenCode llegirà les teves respostes.</string>
-    <string name="settings_speech_to_text_footer">Toca l\'altaveu al costat d\'una resposta per escoltar-la amb la veu i la velocitat que triïs aquí.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Text a veu</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Veu</string>
+    <string name="settings_text_to_speech_speed">Velocitat</string>
+    <string name="settings_text_to_speech_preview">Escolta la veu</string>
+    <string name="settings_text_to_speech_stop">Atura la mostra</string>
+    <string name="settings_text_to_speech_preview_text">Hola, així és com OpenCode llegirà les teves respostes.</string>
+    <string name="settings_text_to_speech_footer">Toca l\'altaveu al costat d\'una resposta per escoltar-la amb la veu i la velocitat que triïs aquí.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Veu</string>

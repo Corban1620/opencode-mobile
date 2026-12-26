@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">कॉल के लिए सर्वर के बजाय आपका OpenAI खाता इस्तेमाल होता है।</string>
     <string name="settings_voice_account_use_for_calls">कॉल के लिए उपयोग करें</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">आवाज़ से टेक्स्ट</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">आवाज़</string>
-    <string name="settings_speech_to_text_speed">गति</string>
-    <string name="settings_speech_to_text_preview">आवाज़ सुनें</string>
-    <string name="settings_speech_to_text_stop">पूर्वावलोकन रोकें</string>
-    <string name="settings_speech_to_text_preview_text">नमस्ते, OpenCode आपके जवाब इस तरह पढ़कर सुनाएगा।</string>
-    <string name="settings_speech_to_text_footer">यहाँ चुनी गई आवाज़ और गति में किसी जवाब को सुनने के लिए उसके बगल वाले स्पीकर पर टैप करें।</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">टेक्स्ट से आवाज़</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">आवाज़</string>
+    <string name="settings_text_to_speech_speed">गति</string>
+    <string name="settings_text_to_speech_preview">आवाज़ सुनें</string>
+    <string name="settings_text_to_speech_stop">पूर्वावलोकन रोकें</string>
+    <string name="settings_text_to_speech_preview_text">नमस्ते, OpenCode आपके जवाब इस तरह पढ़कर सुनाएगा।</string>
+    <string name="settings_text_to_speech_footer">यहाँ चुनी गई आवाज़ और गति में किसी जवाब को सुनने के लिए उसके बगल वाले स्पीकर पर टैप करें।</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">वॉइस</string>

@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Զանգերն օգտագործում են ձեր OpenAI հաշիվը՝ սերվերի փոխարեն։</string>
     <string name="settings_voice_account_use_for_calls">Օգտագործել զանգերի համար</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Խոսքից տեքստ</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Ձայն</string>
-    <string name="settings_speech_to_text_speed">Արագություն</string>
-    <string name="settings_speech_to_text_preview">Լսել ձայնը</string>
-    <string name="settings_speech_to_text_stop">Կանգնեցնել լսումը</string>
-    <string name="settings_speech_to_text_preview_text">Բարև, ահա այսպես OpenCode-ը կկարդա ձեր պատասխանները։</string>
-    <string name="settings_speech_to_text_footer">Հպեք պատասխանի կողքի բարձրախոսին՝ այն այստեղ ընտրված ձայնով և արագությամբ լսելու համար։</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Տեքստից խոսք</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Ձայն</string>
+    <string name="settings_text_to_speech_speed">Արագություն</string>
+    <string name="settings_text_to_speech_preview">Լսել ձայնը</string>
+    <string name="settings_text_to_speech_stop">Կանգնեցնել լսումը</string>
+    <string name="settings_text_to_speech_preview_text">Բարև, ահա այսպես OpenCode-ը կկարդա ձեր պատասխանները։</string>
+    <string name="settings_text_to_speech_footer">Հպեք պատասխանի կողքի բարձրախոսին՝ այն այստեղ ընտրված ձայնով և արագությամբ լսելու համար։</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Ձայն</string>

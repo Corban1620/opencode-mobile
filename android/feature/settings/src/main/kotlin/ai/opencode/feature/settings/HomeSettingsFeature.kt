@@ -255,7 +255,7 @@ class HomeSettingsFeature : Reducer<HomeSettingsFeature.State, HomeSettingsFeatu
             Action.SpeechPreviewTapped -> {
                 haptics.play(Haptic.tap)
                 speech.speak(
-                    localized(R.string.settings_speech_to_text_preview_text),
+                    localized(R.string.settings_text_to_speech_preview_text),
                     key = "settings-preview",
                     voice = shared(SharedKeys.speechVoice).value,
                     speed = shared(SharedKeys.speechSpeed).value,

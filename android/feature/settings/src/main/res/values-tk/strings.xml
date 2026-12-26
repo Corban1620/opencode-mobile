@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Jaňlar serweriň ýerine OpenAI hasabyňyzy ulanýar.</string>
     <string name="settings_voice_account_use_for_calls">Jaňlar üçin ulan</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Sesi tekste öwür</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Ses</string>
-    <string name="settings_speech_to_text_speed">Tizlik</string>
-    <string name="settings_speech_to_text_preview">Sesi diňläp gör</string>
-    <string name="settings_speech_to_text_stop">Diňlemegi duruz</string>
-    <string name="settings_speech_to_text_preview_text">Salam, OpenCode jogaplaryňyzy şeýle okar.</string>
-    <string name="settings_speech_to_text_footer">Jogaby şu ýerde saýlan sesiňiz we tizligiňiz bilen diňlemek üçin onuň ýanyndaky dinamik nyşanyna basyň.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Teksti sese öwür</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Ses</string>
+    <string name="settings_text_to_speech_speed">Tizlik</string>
+    <string name="settings_text_to_speech_preview">Sesi diňläp gör</string>
+    <string name="settings_text_to_speech_stop">Diňlemegi duruz</string>
+    <string name="settings_text_to_speech_preview_text">Salam, OpenCode jogaplaryňyzy şeýle okar.</string>
+    <string name="settings_text_to_speech_footer">Jogaby şu ýerde saýlan sesiňiz we tizligiňiz bilen diňlemek üçin onuň ýanyndaky dinamik nyşanyna basyň.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Ses</string>

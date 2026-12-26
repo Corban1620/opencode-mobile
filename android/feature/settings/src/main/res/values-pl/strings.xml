@@ -235,15 +235,15 @@
     <string name="settings_voice_account_key_footer">Rozmowy korzystają z twojego konta OpenAI zamiast z serwera.</string>
     <string name="settings_voice_account_use_for_calls">Używaj do rozmów</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Zamiana mowy na tekst</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Głos</string>
-    <string name="settings_speech_to_text_speed">Szybkość</string>
-    <string name="settings_speech_to_text_preview">Odsłuchaj głos</string>
-    <string name="settings_speech_to_text_stop">Zatrzymaj odsłuch</string>
-    <string name="settings_speech_to_text_preview_text">Cześć, tak OpenCode będzie odczytywać twoje odpowiedzi.</string>
-    <string name="settings_speech_to_text_footer">Dotknij głośnika obok odpowiedzi, aby ją odsłuchać wybranym tutaj głosem i z wybraną szybkością.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Zamiana tekstu na mowę</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Głos</string>
+    <string name="settings_text_to_speech_speed">Szybkość</string>
+    <string name="settings_text_to_speech_preview">Odsłuchaj głos</string>
+    <string name="settings_text_to_speech_stop">Zatrzymaj odsłuch</string>
+    <string name="settings_text_to_speech_preview_text">Cześć, tak OpenCode będzie odczytywać twoje odpowiedzi.</string>
+    <string name="settings_text_to_speech_footer">Dotknij głośnika obok odpowiedzi, aby ją odsłuchać wybranym tutaj głosem i z wybraną szybkością.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Głos</string>

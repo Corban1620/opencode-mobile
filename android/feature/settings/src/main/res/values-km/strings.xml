@@ -223,15 +223,15 @@
     <string name="settings_voice_account_key_footer">ការហៅប្រើគណនី OpenAI របស់អ្នកជំនួសម៉ាស៊ីនមេ។</string>
     <string name="settings_voice_account_use_for_calls">ប្រើសម្រាប់ការហៅ</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">សំឡេងទៅជាអត្ថបទ</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">សំឡេង</string>
-    <string name="settings_speech_to_text_speed">ល្បឿន</string>
-    <string name="settings_speech_to_text_preview">ស្តាប់សំឡេងសាកល្បង</string>
-    <string name="settings_speech_to_text_stop">ឈប់ស្តាប់សាកល្បង</string>
-    <string name="settings_speech_to_text_preview_text">សួស្តី នេះជារបៀបដែល OpenCode នឹងអានការឆ្លើយតបរបស់អ្នក។</string>
-    <string name="settings_speech_to_text_footer">ប៉ះរូបឧបករណ៍បំពងសំឡេងក្បែរការឆ្លើយតប ដើម្បីស្តាប់តាមសំឡេង និងល្បឿនដែលអ្នកជ្រើសរើសនៅទីនេះ។</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">អត្ថបទទៅជាសំឡេង</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">សំឡេង</string>
+    <string name="settings_text_to_speech_speed">ល្បឿន</string>
+    <string name="settings_text_to_speech_preview">ស្តាប់សំឡេងសាកល្បង</string>
+    <string name="settings_text_to_speech_stop">ឈប់ស្តាប់សាកល្បង</string>
+    <string name="settings_text_to_speech_preview_text">សួស្តី នេះជារបៀបដែល OpenCode នឹងអានការឆ្លើយតបរបស់អ្នក។</string>
+    <string name="settings_text_to_speech_footer">ប៉ះរូបឧបករណ៍បំពងសំឡេងក្បែរការឆ្លើយតប ដើម្បីស្តាប់តាមសំឡេង និងល្បឿនដែលអ្នកជ្រើសរើសនៅទីនេះ។</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">សំឡេង</string>

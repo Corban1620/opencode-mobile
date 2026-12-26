@@ -223,15 +223,15 @@
     <string name="settings_voice_account_key_footer">通话使用你的 OpenAI 账户，而非服务器。</string>
     <string name="settings_voice_account_use_for_calls">用于通话</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">语音转文本</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">语音</string>
-    <string name="settings_speech_to_text_speed">语速</string>
-    <string name="settings_speech_to_text_preview">试听语音</string>
-    <string name="settings_speech_to_text_stop">停止试听</string>
-    <string name="settings_speech_to_text_preview_text">你好，OpenCode 会像这样朗读你的回复。</string>
-    <string name="settings_speech_to_text_footer">点击回复旁的扬声器图标，即可用这里选择的语音和语速收听。</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">文本转语音</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">语音</string>
+    <string name="settings_text_to_speech_speed">语速</string>
+    <string name="settings_text_to_speech_preview">试听语音</string>
+    <string name="settings_text_to_speech_stop">停止试听</string>
+    <string name="settings_text_to_speech_preview_text">你好，OpenCode 会像这样朗读你的回复。</string>
+    <string name="settings_text_to_speech_footer">点击回复旁的扬声器图标，即可用这里选择的语音和语速收听。</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">语音</string>

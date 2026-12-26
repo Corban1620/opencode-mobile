@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Kõned kasutavad serveri asemel sinu OpenAI kontot.</string>
     <string name="settings_voice_account_use_for_calls">Kasuta kõnedeks</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Kõne tekstiks</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Hääl</string>
-    <string name="settings_speech_to_text_speed">Kiirus</string>
-    <string name="settings_speech_to_text_preview">Kuula häält</string>
-    <string name="settings_speech_to_text_stop">Peata eelkuulamine</string>
-    <string name="settings_speech_to_text_preview_text">Tere, nii loeb OpenCode sinu vastuseid ette.</string>
-    <string name="settings_speech_to_text_footer">Puuduta vastuse kõrval olevat kõlarit, et kuulata seda siin valitud hääle ja kiirusega.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Tekst kõneks</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Hääl</string>
+    <string name="settings_text_to_speech_speed">Kiirus</string>
+    <string name="settings_text_to_speech_preview">Kuula häält</string>
+    <string name="settings_text_to_speech_stop">Peata eelkuulamine</string>
+    <string name="settings_text_to_speech_preview_text">Tere, nii loeb OpenCode sinu vastuseid ette.</string>
+    <string name="settings_text_to_speech_footer">Puuduta vastuse kõrval olevat kõlarit, et kuulata seda siin valitud hääle ja kiirusega.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Hääl</string>

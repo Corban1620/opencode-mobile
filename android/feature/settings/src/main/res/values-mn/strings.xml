@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Дуудлагад серверийн оронд таны OpenAI бүртгэлийг ашиглана.</string>
     <string name="settings_voice_account_use_for_calls">Дуудлагад ашиглах</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Яриаг текст болгох</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Дуу хоолой</string>
-    <string name="settings_speech_to_text_speed">Хурд</string>
-    <string name="settings_speech_to_text_preview">Дуу хоолой сонсож үзэх</string>
-    <string name="settings_speech_to_text_stop">Сонсож үзэхийг зогсоох</string>
-    <string name="settings_speech_to_text_preview_text">Сайн уу, OpenCode таны хариултыг ингэж уншина.</string>
-    <string name="settings_speech_to_text_footer">Хариултын хажуу дахь чанга яригч дээр дарж энд сонгосон дуу хоолой, хурдаар сонсоорой.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Текстийг яриа болгох</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Дуу хоолой</string>
+    <string name="settings_text_to_speech_speed">Хурд</string>
+    <string name="settings_text_to_speech_preview">Дуу хоолой сонсож үзэх</string>
+    <string name="settings_text_to_speech_stop">Сонсож үзэхийг зогсоох</string>
+    <string name="settings_text_to_speech_preview_text">Сайн уу, OpenCode таны хариултыг ингэж уншина.</string>
+    <string name="settings_text_to_speech_footer">Хариултын хажуу дахь чанга яригч дээр дарж энд сонгосон дуу хоолой, хурдаар сонсоорой.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Дуу хоолой</string>

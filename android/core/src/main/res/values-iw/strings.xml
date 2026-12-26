@@ -72,7 +72,7 @@
     <string name="core_this_device_casual_name_phone">טלפון</string>
     <string name="core_this_device_casual_name_tablet">טאבלט</string>
 
-    <!-- Speech To Text (reading replies aloud) -->
+    <!-- Text To Speech (reading replies aloud) -->
     <string name="core_speech_voice_default">ברירת המחדל של המערכת</string>
     <string name="core_speech_voice_clear">צלול</string>
     <string name="core_speech_voice_warm">חם</string>

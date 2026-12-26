@@ -17,7 +17,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import java.util.Locale
 
-/** Settings › Speech To Text › Voice. Five presets, resolved against the device's TTS voices. */
+/** Settings › Text To Speech › Voice. Five presets, resolved against the device's TTS voices. */
 @kotlinx.serialization.Serializable
 enum class SpeechVoice(
     val voiceIndex: Int,
@@ -44,7 +44,7 @@ enum class SpeechVoice(
     }
 }
 
-/** Settings › Speech To Text › Speed. */
+/** Settings › Text To Speech › Speed. */
 @kotlinx.serialization.Serializable
 enum class SpeechSpeed(
     val rate: Float,
@@ -146,7 +146,7 @@ private class AndroidSpeechSynthesis(private val context: Context) : SpeechSynth
     private fun start(current: Request, tts: TextToSpeech) {
         tts.setAudioAttributes(
             AudioAttributes.Builder()
-                .setUsage(AudioAttributes.USAGE_MEDIA)
+                .setUsage(AudioAttributes.USAGE_ASSISTANCE_ACCESSIBILITY)
                 .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
                 .build(),
         )

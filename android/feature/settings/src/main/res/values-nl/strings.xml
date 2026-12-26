@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Oproepen gebruiken je OpenAI-account in plaats van een server.</string>
     <string name="settings_voice_account_use_for_calls">Gebruiken voor oproepen</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Spraak naar tekst</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Stem</string>
-    <string name="settings_speech_to_text_speed">Snelheid</string>
-    <string name="settings_speech_to_text_preview">Stem beluisteren</string>
-    <string name="settings_speech_to_text_stop">Voorbeeld stoppen</string>
-    <string name="settings_speech_to_text_preview_text">Hallo, zo leest OpenCode je reacties voor.</string>
-    <string name="settings_speech_to_text_footer">Tik op de luidspreker naast een reactie om deze te horen met de stem en snelheid die je hier kiest.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Tekst naar spraak</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Stem</string>
+    <string name="settings_text_to_speech_speed">Snelheid</string>
+    <string name="settings_text_to_speech_preview">Stem beluisteren</string>
+    <string name="settings_text_to_speech_stop">Voorbeeld stoppen</string>
+    <string name="settings_text_to_speech_preview_text">Hallo, zo leest OpenCode je reacties voor.</string>
+    <string name="settings_text_to_speech_footer">Tik op de luidspreker naast een reactie om deze te horen met de stem en snelheid die je hier kiest.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Spraak</string>

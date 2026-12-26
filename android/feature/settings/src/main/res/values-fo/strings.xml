@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Samrøður brúka tína OpenAI-kontu í staðin fyri ein ambætara.</string>
     <string name="settings_voice_account_use_for_calls">Brúka til samrøður</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Tala til tekst</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Rødd</string>
-    <string name="settings_speech_to_text_speed">Ferð</string>
-    <string name="settings_speech_to_text_preview">Royn rødd</string>
-    <string name="settings_speech_to_text_stop">Steðga roynd</string>
-    <string name="settings_speech_to_text_preview_text">Hey, soleiðis fer OpenCode at lesa svarini fyri tær.</string>
-    <string name="settings_speech_to_text_footer">Trýst á hátalaran við síðuna av einum svari fyri at hoyra tað við røddini og ferðini, tú velur her.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Tekstur til talu</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Rødd</string>
+    <string name="settings_text_to_speech_speed">Ferð</string>
+    <string name="settings_text_to_speech_preview">Royn rødd</string>
+    <string name="settings_text_to_speech_stop">Steðga roynd</string>
+    <string name="settings_text_to_speech_preview_text">Hey, soleiðis fer OpenCode at lesa svarini fyri tær.</string>
+    <string name="settings_text_to_speech_footer">Trýst á hátalaran við síðuna av einum svari fyri at hoyra tað við røddini og ferðini, tú velur her.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Rødd</string>

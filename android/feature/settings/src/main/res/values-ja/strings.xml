@@ -223,15 +223,15 @@
     <string name="settings_voice_account_key_footer">サーバーの代わりに自分のOpenAIアカウントで通話します。</string>
     <string name="settings_voice_account_use_for_calls">通話に使用</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">音声読み上げ</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">声</string>
-    <string name="settings_speech_to_text_speed">速度</string>
-    <string name="settings_speech_to_text_preview">声を試聴</string>
-    <string name="settings_speech_to_text_stop">試聴を停止</string>
-    <string name="settings_speech_to_text_preview_text">こんにちは。OpenCodeはこのように返信を読み上げます。</string>
-    <string name="settings_speech_to_text_footer">返信の横のスピーカーをタップすると、ここで選んだ声と速度で読み上げます。</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">音声読み上げ</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">声</string>
+    <string name="settings_text_to_speech_speed">速度</string>
+    <string name="settings_text_to_speech_preview">声を試聴</string>
+    <string name="settings_text_to_speech_stop">試聴を停止</string>
+    <string name="settings_text_to_speech_preview_text">こんにちは。OpenCodeはこのように返信を読み上げます。</string>
+    <string name="settings_text_to_speech_footer">返信の横のスピーカーをタップすると、ここで選んだ声と速度で読み上げます。</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">音声</string>

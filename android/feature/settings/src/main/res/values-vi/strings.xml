@@ -223,15 +223,15 @@
     <string name="settings_voice_account_key_footer">Cuộc gọi dùng tài khoản OpenAI của bạn thay vì máy chủ.</string>
     <string name="settings_voice_account_use_for_calls">Dùng cho cuộc gọi</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Chuyển giọng nói thành văn bản</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Giọng nói</string>
-    <string name="settings_speech_to_text_speed">Tốc độ</string>
-    <string name="settings_speech_to_text_preview">Nghe thử giọng nói</string>
-    <string name="settings_speech_to_text_stop">Dừng nghe thử</string>
-    <string name="settings_speech_to_text_preview_text">Xin chào, đây là cách OpenCode sẽ đọc phản hồi của bạn.</string>
-    <string name="settings_speech_to_text_footer">Chạm vào biểu tượng loa cạnh phản hồi để nghe bằng giọng nói và tốc độ bạn chọn ở đây.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Chuyển văn bản thành giọng nói</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Giọng nói</string>
+    <string name="settings_text_to_speech_speed">Tốc độ</string>
+    <string name="settings_text_to_speech_preview">Nghe thử giọng nói</string>
+    <string name="settings_text_to_speech_stop">Dừng nghe thử</string>
+    <string name="settings_text_to_speech_preview_text">Xin chào, đây là cách OpenCode sẽ đọc phản hồi của bạn.</string>
+    <string name="settings_text_to_speech_footer">Chạm vào biểu tượng loa cạnh phản hồi để nghe bằng giọng nói và tốc độ bạn chọn ở đây.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Giọng nói</string>

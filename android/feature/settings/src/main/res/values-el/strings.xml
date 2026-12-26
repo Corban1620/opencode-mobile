@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Οι κλήσεις χρησιμοποιούν τον λογαριασμό σας OpenAI αντί για διακομιστή.</string>
     <string name="settings_voice_account_use_for_calls">Χρήση για κλήσεις</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Ομιλία σε κείμενο</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Φωνή</string>
-    <string name="settings_speech_to_text_speed">Ταχύτητα</string>
-    <string name="settings_speech_to_text_preview">Προεπισκόπηση φωνής</string>
-    <string name="settings_speech_to_text_stop">Διακοπή προεπισκόπησης</string>
-    <string name="settings_speech_to_text_preview_text">Γεια σας, έτσι θα διαβάζει το OpenCode τις απαντήσεις.</string>
-    <string name="settings_speech_to_text_footer">Πατήστε το ηχείο δίπλα σε μια απάντηση για να την ακούσετε με τη φωνή και την ταχύτητα που επιλέξατε εδώ.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Κείμενο σε ομιλία</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Φωνή</string>
+    <string name="settings_text_to_speech_speed">Ταχύτητα</string>
+    <string name="settings_text_to_speech_preview">Προεπισκόπηση φωνής</string>
+    <string name="settings_text_to_speech_stop">Διακοπή προεπισκόπησης</string>
+    <string name="settings_text_to_speech_preview_text">Γεια σας, έτσι θα διαβάζει το OpenCode τις απαντήσεις.</string>
+    <string name="settings_text_to_speech_footer">Πατήστε το ηχείο δίπλα σε μια απάντηση για να την ακούσετε με τη φωνή και την ταχύτητα που επιλέξατε εδώ.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Φωνή</string>

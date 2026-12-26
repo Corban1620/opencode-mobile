@@ -71,7 +71,7 @@
     <string name="core_this_device_casual_name_phone">puhelin</string>
     <string name="core_this_device_casual_name_tablet">tabletti</string>
 
-    <!-- Speech To Text (reading replies aloud) -->
+    <!-- Text To Speech (reading replies aloud) -->
     <string name="core_speech_voice_default">Järjestelmän oletus</string>
     <string name="core_speech_voice_clear">Selkeä</string>
     <string name="core_speech_voice_warm">Lämmin</string>

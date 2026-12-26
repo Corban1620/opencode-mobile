@@ -143,11 +143,11 @@ object SharedKeys {
     /** Settings › Sessions › Start In: where a new session that names no folder starts. */
     val newSessionStart = SharedKey.appStorage("new-session-start", NewSessionStart.DefaultDirectory)
 
-    /** Settings › Speech To Text › Voice used when reading a reply aloud. */
-    val speechVoice = SharedKey.appStorage("speech-to-text-voice", SpeechVoice.Default)
+    /** Settings › Text To Speech › Voice used when reading a reply aloud. */
+    val speechVoice = SharedKey.appStorage("text-to-speech-voice", SpeechVoice.Default)
 
-    /** Settings › Speech To Text › Speed used when reading a reply aloud. */
-    val speechSpeed = SharedKey.appStorage("speech-to-text-speed", SpeechSpeed.Normal)
+    /** Settings › Text To Speech › Speed used when reading a reply aloud. */
+    val speechSpeed = SharedKey.appStorage("text-to-speech-speed", SpeechSpeed.Normal)
 }
 
 /** Settings › Sessions › Start In. */

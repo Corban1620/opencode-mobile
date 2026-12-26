@@ -231,15 +231,15 @@
     <string name="settings_voice_account_key_footer">Apelurile folosesc contul tău OpenAI în locul unui server.</string>
     <string name="settings_voice_account_use_for_calls">Folosește pentru apeluri</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Transformare voce în text</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Voce</string>
-    <string name="settings_speech_to_text_speed">Viteză</string>
-    <string name="settings_speech_to_text_preview">Ascultă vocea</string>
-    <string name="settings_speech_to_text_stop">Oprește previzualizarea</string>
-    <string name="settings_speech_to_text_preview_text">Salut, așa va citi OpenCode răspunsurile tale.</string>
-    <string name="settings_speech_to_text_footer">Atinge difuzorul de lângă un răspuns ca să-l asculți cu vocea și viteza alese aici.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Transformare text în vorbire</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Voce</string>
+    <string name="settings_text_to_speech_speed">Viteză</string>
+    <string name="settings_text_to_speech_preview">Ascultă vocea</string>
+    <string name="settings_text_to_speech_stop">Oprește previzualizarea</string>
+    <string name="settings_text_to_speech_preview_text">Salut, așa va citi OpenCode răspunsurile tale.</string>
+    <string name="settings_text_to_speech_footer">Atinge difuzorul de lângă un răspuns ca să-l asculți cu vocea și viteza alese aici.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Voce</string>

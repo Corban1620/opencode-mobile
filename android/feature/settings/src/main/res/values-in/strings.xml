@@ -223,15 +223,15 @@
     <string name="settings_voice_account_key_footer">Panggilan memakai akun OpenAI Anda, bukan server.</string>
     <string name="settings_voice_account_use_for_calls">Gunakan untuk panggilan</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Ucapan ke teks</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Suara</string>
-    <string name="settings_speech_to_text_speed">Kecepatan</string>
-    <string name="settings_speech_to_text_preview">Pratinjau suara</string>
-    <string name="settings_speech_to_text_stop">Hentikan pratinjau</string>
-    <string name="settings_speech_to_text_preview_text">Halo, seperti inilah suara OpenCode saat membacakan balasan Anda.</string>
-    <string name="settings_speech_to_text_footer">Ketuk ikon pengeras suara di samping balasan untuk mendengarkannya dengan suara dan kecepatan yang dipilih di sini.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Teks ke ucapan</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Suara</string>
+    <string name="settings_text_to_speech_speed">Kecepatan</string>
+    <string name="settings_text_to_speech_preview">Pratinjau suara</string>
+    <string name="settings_text_to_speech_stop">Hentikan pratinjau</string>
+    <string name="settings_text_to_speech_preview_text">Halo, seperti inilah suara OpenCode saat membacakan balasan Anda.</string>
+    <string name="settings_text_to_speech_footer">Ketuk ikon pengeras suara di samping balasan untuk mendengarkannya dengan suara dan kecepatan yang dipilih di sini.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Suara</string>

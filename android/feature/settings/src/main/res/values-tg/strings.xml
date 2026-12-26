@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Зангҳо ба ҷойи сервер ҳисоби OpenAI-и шуморо истифода мебаранд.</string>
     <string name="settings_voice_account_use_for_calls">Барои зангҳо истифода баред</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Гуфтор ба матн</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Овоз</string>
-    <string name="settings_speech_to_text_speed">Суръат</string>
-    <string name="settings_speech_to_text_preview">Намунаи овозро гӯш кунед</string>
-    <string name="settings_speech_to_text_stop">Намунаро қатъ кунед</string>
-    <string name="settings_speech_to_text_preview_text">Салом, OpenCode ҷавобҳои шуморо чунин мехонад.</string>
-    <string name="settings_speech_to_text_footer">Ба баландгӯяк дар паҳлӯи ҷавоб ламс кунед, то онро бо овоз ва суръати дар ин ҷо интихобшуда шунавед.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Матн ба гуфтор</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Овоз</string>
+    <string name="settings_text_to_speech_speed">Суръат</string>
+    <string name="settings_text_to_speech_preview">Намунаи овозро гӯш кунед</string>
+    <string name="settings_text_to_speech_stop">Намунаро қатъ кунед</string>
+    <string name="settings_text_to_speech_preview_text">Салом, OpenCode ҷавобҳои шуморо чунин мехонад.</string>
+    <string name="settings_text_to_speech_footer">Ба баландгӯяк дар паҳлӯи ҷавоб ламс кунед, то онро бо овоз ва суръати дар ин ҷо интихобшуда шунавед.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Овоз</string>

@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">ጥሪዎች ከአገልጋይ ይልቅ የእርስዎን OpenAI መለያ ይጠቀማሉ።</string>
     <string name="settings_voice_account_use_for_calls">ለጥሪዎች ተጠቀም</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">ንግግር ወደ ጽሑፍ</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">ድምፅ</string>
-    <string name="settings_speech_to_text_speed">ፍጥነት</string>
-    <string name="settings_speech_to_text_preview">የድምፅ ናሙና አዳምጥ</string>
-    <string name="settings_speech_to_text_stop">ናሙና ማጫወትን አቁም</string>
-    <string name="settings_speech_to_text_preview_text">ሰላም፣ OpenCode ምላሾችዎን የሚያነበው በዚህ መልኩ ነው።</string>
-    <string name="settings_speech_to_text_footer">ምላሹን እዚህ በመረጡት ድምፅና ፍጥነት ለመስማት ከጎኑ ያለውን የድምፅ ማጉያ ምልክት መታ ያድርጉ።</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">ጽሑፍ ወደ ንግግር</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">ድምፅ</string>
+    <string name="settings_text_to_speech_speed">ፍጥነት</string>
+    <string name="settings_text_to_speech_preview">የድምፅ ናሙና አዳምጥ</string>
+    <string name="settings_text_to_speech_stop">ናሙና ማጫወትን አቁም</string>
+    <string name="settings_text_to_speech_preview_text">ሰላም፣ OpenCode ምላሾችዎን የሚያነበው በዚህ መልኩ ነው።</string>
+    <string name="settings_text_to_speech_footer">ምላሹን እዚህ በመረጡት ድምፅና ፍጥነት ለመስማት ከጎኑ ያለውን የድምፅ ማጉያ ምልክት መታ ያድርጉ።</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">ድምፅ</string>

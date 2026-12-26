@@ -235,15 +235,15 @@
     <string name="settings_voice_account_key_footer">Skambučiams vietoj serverio naudojama jūsų OpenAI paskyra.</string>
     <string name="settings_voice_account_use_for_calls">Naudoti skambučiams</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Šneka į tekstą</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Balsas</string>
-    <string name="settings_speech_to_text_speed">Greitis</string>
-    <string name="settings_speech_to_text_preview">Perklausyti balsą</string>
-    <string name="settings_speech_to_text_stop">Stabdyti perklausą</string>
-    <string name="settings_speech_to_text_preview_text">Sveiki, štai kaip OpenCode skaitys jūsų atsakymus.</string>
-    <string name="settings_speech_to_text_footer">Palieskite garsiakalbį šalia atsakymo, kad išgirstumėte jį čia pasirinktu balsu ir greičiu.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Tekstas į šneką</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Balsas</string>
+    <string name="settings_text_to_speech_speed">Greitis</string>
+    <string name="settings_text_to_speech_preview">Perklausyti balsą</string>
+    <string name="settings_text_to_speech_stop">Stabdyti perklausą</string>
+    <string name="settings_text_to_speech_preview_text">Sveiki, štai kaip OpenCode skaitys jūsų atsakymus.</string>
+    <string name="settings_text_to_speech_footer">Palieskite garsiakalbį šalia atsakymo, kad išgirstumėte jį čia pasirinktu balsu ir greičiu.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Balsas</string>

@@ -231,15 +231,15 @@
     <string name="settings_voice_account_key_footer">Pozivi koriste tvoj OpenAI račun umjesto servera.</string>
     <string name="settings_voice_account_use_for_calls">Koristi za pozive</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title">Govor u tekst</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Glas</string>
-    <string name="settings_speech_to_text_speed">Brzina</string>
-    <string name="settings_speech_to_text_preview">Preslušaj glas</string>
-    <string name="settings_speech_to_text_stop">Zaustavi preslušavanje</string>
-    <string name="settings_speech_to_text_preview_text">Zdravo, ovako će OpenCode čitati tvoje odgovore.</string>
-    <string name="settings_speech_to_text_footer">Dodirni zvučnik pored odgovora da ga čuješ glasom i brzinom koje ovdje odabereš.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Tekst u govor</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Glas</string>
+    <string name="settings_text_to_speech_speed">Brzina</string>
+    <string name="settings_text_to_speech_preview">Preslušaj glas</string>
+    <string name="settings_text_to_speech_stop">Zaustavi preslušavanje</string>
+    <string name="settings_text_to_speech_preview_text">Zdravo, ovako će OpenCode čitati tvoje odgovore.</string>
+    <string name="settings_text_to_speech_footer">Dodirni zvučnik pored odgovora da ga čuješ glasom i brzinom koje ovdje odabereš.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Glas</string>

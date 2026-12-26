@@ -227,15 +227,15 @@
     <string name="settings_voice_account_key_footer">Thirrjet përdorin llogarinë tënde OpenAI në vend të një serveri.</string>
     <string name="settings_voice_account_use_for_calls">Përdor për thirrje</string>
 
-    <!-- Speech To Text -->
-    <string name="settings_speech_to_text_title"> Nga e folura në tekst</string>
-    <string name="settings_speech_to_text_summary">%1$s · %2$s</string>
-    <string name="settings_speech_to_text_voice">Zëri</string>
-    <string name="settings_speech_to_text_speed">Shpejtësia</string>
-    <string name="settings_speech_to_text_preview">Provo zërin</string>
-    <string name="settings_speech_to_text_stop">Ndalo provën</string>
-    <string name="settings_speech_to_text_preview_text">Përshëndetje, kështu do t\'i lexojë OpenCode përgjigjet e tua.</string>
-    <string name="settings_speech_to_text_footer">Prek altoparlantin pranë një përgjigjeje për ta dëgjuar me zërin dhe shpejtësinë që zgjedh këtu.</string>
+    <!-- Text To Speech -->
+    <string name="settings_text_to_speech_title">Nga teksti në të folur</string>
+    <string name="settings_text_to_speech_summary">%1$s · %2$s</string>
+    <string name="settings_text_to_speech_voice">Zëri</string>
+    <string name="settings_text_to_speech_speed">Shpejtësia</string>
+    <string name="settings_text_to_speech_preview">Provo zërin</string>
+    <string name="settings_text_to_speech_stop">Ndalo provën</string>
+    <string name="settings_text_to_speech_preview_text">Përshëndetje, kështu do t\'i lexojë OpenCode përgjigjet e tua.</string>
+    <string name="settings_text_to_speech_footer">Prek altoparlantin pranë një përgjigjeje për ta dëgjuar me zërin dhe shpejtësinë që zgjedh këtu.</string>
 
     <!-- Voice -->
     <string name="settings_voice_title">Zëri</string>

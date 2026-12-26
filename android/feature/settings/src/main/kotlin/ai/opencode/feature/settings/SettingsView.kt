@@ -139,7 +139,7 @@ private fun SettingsPageContent(store: SettingsStore, page: SettingsPage) {
         SettingsPage.Models -> ModelVisibilitySettingsView(store)
         is SettingsPage.ModelProvider -> ModelVisibilityProviderView(store, page.providerID)
         SettingsPage.Voice -> VoiceSettingsView(store)
-        SettingsPage.SpeechToText -> SpeechToTextSettingsView(store)
+        SettingsPage.TextToSpeech -> TextToSpeechSettingsView(store)
         is SettingsPage.VoiceProvider -> VoiceProviderDetailPage(store, page.opensAccount)
         SettingsPage.VoiceAccount -> VoiceProviderAccountPage(store)
         SettingsPage.VoiceDelegator -> VoiceDelegatorSettingsPage(store)
@@ -293,13 +293,13 @@ private fun SettingsRootPage(store: SettingsStore) {
                 }
                 SettingsDivider(inset = true)
                 SettingsRow(
-                    stringResource(R.string.settings_speech_to_text_title),
+                    stringResource(R.string.settings_text_to_speech_title),
                     "speaker.wave.2.fill",
                     SettingsTint.Purple,
-                    value = stringResource(R.string.settings_speech_to_text_summary, speechVoice.title, speechSpeed.title),
-                    modifier = returnFocus.on(SettingsPage.SpeechToText),
+                    value = stringResource(R.string.settings_text_to_speech_summary, speechVoice.title, speechSpeed.title),
+                    modifier = returnFocus.on(SettingsPage.TextToSpeech),
                 ) {
-                    push(SettingsPage.SpeechToText)
+                    push(SettingsPage.TextToSpeech)
                 }
                 if (notificationPermission != null) {
                     SettingsDivider(inset = true)

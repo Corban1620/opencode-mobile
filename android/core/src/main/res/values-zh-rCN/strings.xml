@@ -70,7 +70,7 @@
     <string name="core_this_device_casual_name_phone">手机</string>
     <string name="core_this_device_casual_name_tablet">平板</string>
 
-    <!-- Speech To Text (reading replies aloud) -->
+    <!-- Text To Speech (reading replies aloud) -->
     <string name="core_speech_voice_default">系统默认</string>
     <string name="core_speech_voice_clear">清晰</string>
     <string name="core_speech_voice_warm">温暖</string>

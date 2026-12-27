@@ -73,11 +73,12 @@
     <string name="core_this_device_casual_name_tablet">tablet</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Predefinita di sistema</string>
-    <string name="core_speech_voice_clear">Chiara</string>
-    <string name="core_speech_voice_warm">Calda</string>
-    <string name="core_speech_voice_bright">Brillante</string>
-    <string name="core_speech_voice_deep">Profonda</string>
+    <string name="core_speech_voice_1">Voce 1</string>
+    <string name="core_speech_voice_2">Voce 2</string>
+    <string name="core_speech_voice_3">Voce 3</string>
+    <string name="core_speech_voice_4">Voce 4</string>
+    <string name="core_speech_voice_5">Voce 5</string>
+    <string name="core_speech_voice_6">Voce 6</string>
     <string name="core_speech_speed_slow">0,75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1,25×</string>

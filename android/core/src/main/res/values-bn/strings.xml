@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">ট্যাবলেট</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">সিস্টেমের ডিফল্ট</string>
-    <string name="core_speech_voice_clear">স্পষ্ট</string>
-    <string name="core_speech_voice_warm">উষ্ণ</string>
-    <string name="core_speech_voice_bright">উজ্জ্বল</string>
-    <string name="core_speech_voice_deep">গভীর</string>
+    <string name="core_speech_voice_1">কণ্ঠস্বর ১</string>
+    <string name="core_speech_voice_2">কণ্ঠস্বর ২</string>
+    <string name="core_speech_voice_3">কণ্ঠস্বর ৩</string>
+    <string name="core_speech_voice_4">কণ্ঠস্বর ৪</string>
+    <string name="core_speech_voice_5">কণ্ঠস্বর ৫</string>
+    <string name="core_speech_voice_6">কণ্ঠস্বর ৬</string>
     <string name="core_speech_speed_slow">০.৭৫×</string>
     <string name="core_speech_speed_normal">১×</string>
     <string name="core_speech_speed_fast">১.২৫×</string>

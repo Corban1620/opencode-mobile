@@ -71,11 +71,12 @@
     <string name="core_this_device_casual_name_tablet">แท็บเล็ต</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">ค่าเริ่มต้นของระบบ</string>
-    <string name="core_speech_voice_clear">ชัดเจน</string>
-    <string name="core_speech_voice_warm">อบอุ่น</string>
-    <string name="core_speech_voice_bright">สดใส</string>
-    <string name="core_speech_voice_deep">ทุ้ม</string>
+    <string name="core_speech_voice_1">เสียง 1</string>
+    <string name="core_speech_voice_2">เสียง 2</string>
+    <string name="core_speech_voice_3">เสียง 3</string>
+    <string name="core_speech_voice_4">เสียง 4</string>
+    <string name="core_speech_voice_5">เสียง 5</string>
+    <string name="core_speech_voice_6">เสียง 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

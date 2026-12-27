@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">tahvelarvuti</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Süsteemi vaikevalik</string>
-    <string name="core_speech_voice_clear">Selge</string>
-    <string name="core_speech_voice_warm">Soe</string>
-    <string name="core_speech_voice_bright">Hele</string>
-    <string name="core_speech_voice_deep">Sügav</string>
+    <string name="core_speech_voice_1">Hääl 1</string>
+    <string name="core_speech_voice_2">Hääl 2</string>
+    <string name="core_speech_voice_3">Hääl 3</string>
+    <string name="core_speech_voice_4">Hääl 4</string>
+    <string name="core_speech_voice_5">Hääl 5</string>
+    <string name="core_speech_voice_6">Hääl 6</string>
     <string name="core_speech_speed_slow">0,75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1,25×</string>

@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">tablet</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Systemets standard</string>
-    <string name="core_speech_voice_clear">Klar</string>
-    <string name="core_speech_voice_warm">Varm</string>
-    <string name="core_speech_voice_bright">Lys</string>
-    <string name="core_speech_voice_deep">Dyb</string>
+    <string name="core_speech_voice_1">Stemme 1</string>
+    <string name="core_speech_voice_2">Stemme 2</string>
+    <string name="core_speech_voice_3">Stemme 3</string>
+    <string name="core_speech_voice_4">Stemme 4</string>
+    <string name="core_speech_voice_5">Stemme 5</string>
+    <string name="core_speech_voice_6">Stemme 6</string>
     <string name="core_speech_speed_slow">0,75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1,25×</string>

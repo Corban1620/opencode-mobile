@@ -74,11 +74,12 @@
     <string name="core_this_device_casual_name_tablet">planšetė</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Sistemos numatytasis</string>
-    <string name="core_speech_voice_clear">Aiškus</string>
-    <string name="core_speech_voice_warm">Šiltas</string>
-    <string name="core_speech_voice_bright">Ryškus</string>
-    <string name="core_speech_voice_deep">Žemas</string>
+    <string name="core_speech_voice_1">1 balsas</string>
+    <string name="core_speech_voice_2">2 balsas</string>
+    <string name="core_speech_voice_3">3 balsas</string>
+    <string name="core_speech_voice_4">4 balsas</string>
+    <string name="core_speech_voice_5">5 balsas</string>
+    <string name="core_speech_voice_6">6 balsas</string>
     <string name="core_speech_speed_slow">0,75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1,25×</string>

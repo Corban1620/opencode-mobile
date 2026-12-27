@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">ٹیبلیٹ</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">سسٹم کا طے شدہ</string>
-    <string name="core_speech_voice_clear">صاف</string>
-    <string name="core_speech_voice_warm">نرم</string>
-    <string name="core_speech_voice_bright">کھنکدار</string>
-    <string name="core_speech_voice_deep">بھاری</string>
+    <string name="core_speech_voice_1">آواز 1</string>
+    <string name="core_speech_voice_2">آواز 2</string>
+    <string name="core_speech_voice_3">آواز 3</string>
+    <string name="core_speech_voice_4">آواز 4</string>
+    <string name="core_speech_voice_5">آواز 5</string>
+    <string name="core_speech_voice_6">آواز 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

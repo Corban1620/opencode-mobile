@@ -71,11 +71,12 @@
     <string name="core_this_device_casual_name_tablet">တက်ဘလက်</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">စနစ် မူရင်း</string>
-    <string name="core_speech_voice_clear">ကြည်လင်သော</string>
-    <string name="core_speech_voice_warm">နွေးထွေးသော</string>
-    <string name="core_speech_voice_bright">တောက်ပသော</string>
-    <string name="core_speech_voice_deep">လေးနက်သော</string>
+    <string name="core_speech_voice_1">အသံ ၁</string>
+    <string name="core_speech_voice_2">အသံ ၂</string>
+    <string name="core_speech_voice_3">အသံ ၃</string>
+    <string name="core_speech_voice_4">အသံ ၄</string>
+    <string name="core_speech_voice_5">အသံ ၅</string>
+    <string name="core_speech_voice_6">အသံ ၆</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

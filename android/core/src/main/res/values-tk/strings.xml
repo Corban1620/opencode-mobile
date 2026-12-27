@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">planşet</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Ulgamyň belleneni</string>
-    <string name="core_speech_voice_clear">Dury</string>
-    <string name="core_speech_voice_warm">Ýyly</string>
-    <string name="core_speech_voice_bright">Açyk</string>
-    <string name="core_speech_voice_deep">Çuň</string>
+    <string name="core_speech_voice_1">Ses 1</string>
+    <string name="core_speech_voice_2">Ses 2</string>
+    <string name="core_speech_voice_3">Ses 3</string>
+    <string name="core_speech_voice_4">Ses 4</string>
+    <string name="core_speech_voice_5">Ses 5</string>
+    <string name="core_speech_voice_6">Ses 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">tablet</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">E paracaktuar nga sistemi</string>
-    <string name="core_speech_voice_clear">I qartë</string>
-    <string name="core_speech_voice_warm">I ngrohtë</string>
-    <string name="core_speech_voice_bright">I çelët</string>
-    <string name="core_speech_voice_deep">I thellë</string>
+    <string name="core_speech_voice_1">Zëri 1</string>
+    <string name="core_speech_voice_2">Zëri 2</string>
+    <string name="core_speech_voice_3">Zëri 3</string>
+    <string name="core_speech_voice_4">Zëri 4</string>
+    <string name="core_speech_voice_5">Zëri 5</string>
+    <string name="core_speech_voice_6">Zëri 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

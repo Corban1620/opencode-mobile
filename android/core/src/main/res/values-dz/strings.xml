@@ -71,11 +71,12 @@
     <string name="core_this_device_casual_name_tablet">ཊེབ་ལེཊ</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">ལམ་ལུགས་ཀྱི་འཐུས་ཤོར།</string>
-    <string name="core_speech_voice_clear">གསལ་ཏོག་ཏོ།</string>
-    <string name="core_speech_voice_warm">དྲོ་ཉམས་ཅན།</string>
-    <string name="core_speech_voice_bright">དྭངས་གསལ།</string>
-    <string name="core_speech_voice_deep">གཏིང་ཟབ།</string>
+    <string name="core_speech_voice_1">སྐད་ ༡ པ།</string>
+    <string name="core_speech_voice_2">སྐད་ ༢ པ།</string>
+    <string name="core_speech_voice_3">སྐད་ ༣ པ།</string>
+    <string name="core_speech_voice_4">སྐད་ ༤ པ།</string>
+    <string name="core_speech_voice_5">སྐད་ ༥ པ།</string>
+    <string name="core_speech_voice_6">སྐད་ ༦ པ།</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

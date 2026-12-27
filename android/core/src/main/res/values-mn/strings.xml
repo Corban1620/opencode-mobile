@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">таблет</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Системийн өгөгдмөл</string>
-    <string name="core_speech_voice_clear">Тод</string>
-    <string name="core_speech_voice_warm">Дулаан</string>
-    <string name="core_speech_voice_bright">Цовоо</string>
-    <string name="core_speech_voice_deep">Гүн</string>
+    <string name="core_speech_voice_1">Дуу хоолой 1</string>
+    <string name="core_speech_voice_2">Дуу хоолой 2</string>
+    <string name="core_speech_voice_3">Дуу хоолой 3</string>
+    <string name="core_speech_voice_4">Дуу хоолой 4</string>
+    <string name="core_speech_voice_5">Дуу хоолой 5</string>
+    <string name="core_speech_voice_6">Дуу хоолой 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">tabletti</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Järjestelmän oletus</string>
-    <string name="core_speech_voice_clear">Selkeä</string>
-    <string name="core_speech_voice_warm">Lämmin</string>
-    <string name="core_speech_voice_bright">Kirkas</string>
-    <string name="core_speech_voice_deep">Matala</string>
+    <string name="core_speech_voice_1">Ääni 1</string>
+    <string name="core_speech_voice_2">Ääni 2</string>
+    <string name="core_speech_voice_3">Ääni 3</string>
+    <string name="core_speech_voice_4">Ääni 4</string>
+    <string name="core_speech_voice_5">Ääni 5</string>
+    <string name="core_speech_voice_6">Ääni 6</string>
     <string name="core_speech_speed_slow">0,75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1,25×</string>

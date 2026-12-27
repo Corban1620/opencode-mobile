@@ -71,11 +71,12 @@
     <string name="core_this_device_casual_name_tablet">ແທັບເລັດ</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ</string>
-    <string name="core_speech_voice_clear">ຈະແຈ້ງ</string>
-    <string name="core_speech_voice_warm">ອົບອຸ່ນ</string>
-    <string name="core_speech_voice_bright">ສົດໃສ</string>
-    <string name="core_speech_voice_deep">ທຸ້ມ</string>
+    <string name="core_speech_voice_1">ສຽງ 1</string>
+    <string name="core_speech_voice_2">ສຽງ 2</string>
+    <string name="core_speech_voice_3">ສຽງ 3</string>
+    <string name="core_speech_voice_4">ສຽງ 4</string>
+    <string name="core_speech_voice_5">ສຽງ 5</string>
+    <string name="core_speech_voice_6">ສຽງ 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

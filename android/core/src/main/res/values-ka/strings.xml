@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">პლანშეტი</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">სისტემის ნაგულისხმევი</string>
-    <string name="core_speech_voice_clear">მკაფიო</string>
-    <string name="core_speech_voice_warm">თბილი</string>
-    <string name="core_speech_voice_bright">ნათელი</string>
-    <string name="core_speech_voice_deep">ღრმა</string>
+    <string name="core_speech_voice_1">ხმა 1</string>
+    <string name="core_speech_voice_2">ხმა 2</string>
+    <string name="core_speech_voice_3">ხმა 3</string>
+    <string name="core_speech_voice_4">ხმა 4</string>
+    <string name="core_speech_voice_5">ხმა 5</string>
+    <string name="core_speech_voice_6">ხმა 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

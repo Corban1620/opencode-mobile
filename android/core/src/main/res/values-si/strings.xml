@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">ටැබ්ලටය</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">පද්ධති පෙරනිමිය</string>
-    <string name="core_speech_voice_clear">පැහැදිලි</string>
-    <string name="core_speech_voice_warm">උණුසුම්</string>
-    <string name="core_speech_voice_bright">දීප්තිමත්</string>
-    <string name="core_speech_voice_deep">ගැඹුරු</string>
+    <string name="core_speech_voice_1">හඬ 1</string>
+    <string name="core_speech_voice_2">හඬ 2</string>
+    <string name="core_speech_voice_3">හඬ 3</string>
+    <string name="core_speech_voice_4">හඬ 4</string>
+    <string name="core_speech_voice_5">හඬ 5</string>
+    <string name="core_speech_voice_6">හඬ 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

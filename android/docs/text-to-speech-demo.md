@@ -1,7 +1,7 @@
 # Text To Speech demo
 
 [text-to-speech-demo.mp4](text-to-speech-demo.mp4) shows Settings › Text To Speech
-(five voice presets, five speeds, Preview Voice) and the speaker button beside a
+(six voice presets, five speeds, Preview Voice) and the speaker button beside a
 finished reply's Copy button. The reply audio in the video was synthesized by the
 Android device's Google Text-to-Speech engine with the **Bright** preset at **1.5×**
 (`en-au-x-auc-local`, pitch 1.15, rate 1.5).
@@ -27,6 +27,11 @@ Android device's Google Text-to-Speech engine with the **Bright** preset at **1.
    listen. To change the voice or speed, open Settings from the drawer and choose
    **Text To Speech**; **Preview Voice** reads a short sample with the current
    settings.
+
+The six voice options are **Voice 1** through **Voice 6**. On a device with
+Google TTS they resolve to six installed English voices; a custom TTS engine can
+map each preset through the `opencode_voice` synthesis parameter (`voice-1` …
+`voice-6`).
 
 Headless Linux emulators cannot always route TTS audio to the host sound card
 (QEMU's `pa` driver fails to initialize); use a phone or an emulator with working

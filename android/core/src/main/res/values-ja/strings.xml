@@ -71,11 +71,12 @@
     <string name="core_this_device_casual_name_tablet">タブレット</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">システムのデフォルト</string>
-    <string name="core_speech_voice_clear">クリア</string>
-    <string name="core_speech_voice_warm">ウォーム</string>
-    <string name="core_speech_voice_bright">ブライト</string>
-    <string name="core_speech_voice_deep">ディープ</string>
+    <string name="core_speech_voice_1">声 1</string>
+    <string name="core_speech_voice_2">声 2</string>
+    <string name="core_speech_voice_3">声 3</string>
+    <string name="core_speech_voice_4">声 4</string>
+    <string name="core_speech_voice_5">声 5</string>
+    <string name="core_speech_voice_6">声 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

@@ -7,6 +7,7 @@ import ai.opencode.core.dependencies.dependency
 import ai.opencode.core.log.AppLog
 import ai.opencode.core.strings.localized
 import android.content.Context
+import android.os.Bundle
 import android.media.AudioAttributes
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
@@ -17,25 +18,27 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import java.util.Locale
 
-/** Settings › Text To Speech › Voice. Five presets, resolved against the device's TTS voices. */
+/** Settings › Text To Speech › Voice. Six presets, resolved against the device's TTS voices. */
 @kotlinx.serialization.Serializable
 enum class SpeechVoice(
+    val id: String,
     val voiceIndex: Int,
     val pitch: Float,
     @StringRes private val titleRes: Int,
 ) {
-    Default(0, 1.0f, R.string.core_speech_voice_default),
-    Clear(0, 1.0f, R.string.core_speech_voice_clear),
-    Warm(1, 0.9f, R.string.core_speech_voice_warm),
-    Bright(2, 1.15f, R.string.core_speech_voice_bright),
-    Deep(3, 0.8f, R.string.core_speech_voice_deep),
+    Voice1("voice-1", 0, 1.0f, R.string.core_speech_voice_1),
+    Voice2("voice-2", 1, 1.05f, R.string.core_speech_voice_2),
+    Voice3("voice-3", 2, 0.95f, R.string.core_speech_voice_3),
+    Voice4("voice-4", 3, 0.85f, R.string.core_speech_voice_4),
+    Voice5("voice-5", 4, 1.0f, R.string.core_speech_voice_5),
+    Voice6("voice-6", 5, 0.8f, R.string.core_speech_voice_6),
     ;
 
     val title: String get() = localized(titleRes)
 
-    /** [null] keeps the system voice for [Default]; other presets choose a distinct installed voice. */
+    /** [null] keeps the system voice when the engine offers none; other presets choose a distinct installed voice. */
     fun resolve(voices: Set<Voice>?): Voice? {
-        if (this == Default || voices.isNullOrEmpty()) return null
+        if (voices.isNullOrEmpty()) return null
         val english = voices.filter { it.locale.language.equals("en", ignoreCase = true) }
         val local = english.filter { !it.isNetworkConnectionRequired && it.name.contains("-local", ignoreCase = true) }
         val pool = (local.ifEmpty { english.filter { !it.isNetworkConnectionRequired } }.ifEmpty { english }.ifEmpty { voices.toList() })
@@ -149,11 +152,12 @@ private class AndroidSpeechSynthesis(private val context: Context) : SpeechSynth
         tts.setPitch(current.voice.pitch)
         val chosen = current.voice.resolve(tts.voices)
         if (chosen != null) tts.voice = chosen else tts.language = Locale.getDefault()
-        AppLog.voice.debug { "speech-start voice=${chosen?.name ?: "default"} rate=${current.speed.rate} pitch=${current.voice.pitch} chunks=${current.chunks.size}" }
+        val params = Bundle().apply { putString("opencode_voice", current.voice.id) }
+        AppLog.voice.debug { "speech-start voice=${chosen?.name ?: "default"} preset=${current.voice.id} rate=${current.speed.rate} pitch=${current.voice.pitch} chunks=${current.chunks.size}" }
         current.chunks.forEachIndexed { index, chunk ->
             val utteranceID = "${current.generation}-$index"
             val mode = if (index == 0) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD
-            if (tts.speak(chunk, mode, null, utteranceID) != TextToSpeech.SUCCESS) {
+            if (tts.speak(chunk, mode, params, utteranceID) != TextToSpeech.SUCCESS) {
                 AppLog.voice.error { "speech-speak-failed chunk=$index/${current.chunks.size}" }
                 finish(utteranceID)
             }

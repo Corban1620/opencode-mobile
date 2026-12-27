@@ -72,11 +72,12 @@
     <string name="core_this_device_casual_name_tablet">planşet</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Sistemin standartı</string>
-    <string name="core_speech_voice_clear">Aydın</string>
-    <string name="core_speech_voice_warm">İsti</string>
-    <string name="core_speech_voice_bright">Parlaq</string>
-    <string name="core_speech_voice_deep">Dərin</string>
+    <string name="core_speech_voice_1">Səs 1</string>
+    <string name="core_speech_voice_2">Səs 2</string>
+    <string name="core_speech_voice_3">Səs 3</string>
+    <string name="core_speech_voice_4">Səs 4</string>
+    <string name="core_speech_voice_5">Səs 5</string>
+    <string name="core_speech_voice_6">Səs 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

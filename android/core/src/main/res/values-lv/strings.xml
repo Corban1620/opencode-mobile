@@ -73,11 +73,12 @@
     <string name="core_this_device_casual_name_tablet">planšetdators</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Sistēmas noklusējums</string>
-    <string name="core_speech_voice_clear">Skaidra</string>
-    <string name="core_speech_voice_warm">Silta</string>
-    <string name="core_speech_voice_bright">Spilgta</string>
-    <string name="core_speech_voice_deep">Dziļa</string>
+    <string name="core_speech_voice_1">1. balss</string>
+    <string name="core_speech_voice_2">2. balss</string>
+    <string name="core_speech_voice_3">3. balss</string>
+    <string name="core_speech_voice_4">4. balss</string>
+    <string name="core_speech_voice_5">5. balss</string>
+    <string name="core_speech_voice_6">6. balss</string>
     <string name="core_speech_speed_slow">0,75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1,25×</string>

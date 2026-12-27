@@ -73,11 +73,12 @@
     <string name="core_this_device_casual_name_tablet">טאבלט</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">ברירת המחדל של המערכת</string>
-    <string name="core_speech_voice_clear">צלול</string>
-    <string name="core_speech_voice_warm">חם</string>
-    <string name="core_speech_voice_bright">בהיר</string>
-    <string name="core_speech_voice_deep">עמוק</string>
+    <string name="core_speech_voice_1">קול 1</string>
+    <string name="core_speech_voice_2">קול 2</string>
+    <string name="core_speech_voice_3">קול 3</string>
+    <string name="core_speech_voice_4">קול 4</string>
+    <string name="core_speech_voice_5">קול 5</string>
+    <string name="core_speech_voice_6">קול 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

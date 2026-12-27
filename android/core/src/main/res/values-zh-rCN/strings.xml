@@ -71,11 +71,12 @@
     <string name="core_this_device_casual_name_tablet">平板</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">系统默认</string>
-    <string name="core_speech_voice_clear">清晰</string>
-    <string name="core_speech_voice_warm">温暖</string>
-    <string name="core_speech_voice_bright">明亮</string>
-    <string name="core_speech_voice_deep">低沉</string>
+    <string name="core_speech_voice_1">语音 1</string>
+    <string name="core_speech_voice_2">语音 2</string>
+    <string name="core_speech_voice_3">语音 3</string>
+    <string name="core_speech_voice_4">语音 4</string>
+    <string name="core_speech_voice_5">语音 5</string>
+    <string name="core_speech_voice_6">语音 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

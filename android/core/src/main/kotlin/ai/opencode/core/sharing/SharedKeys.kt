@@ -144,7 +144,7 @@ object SharedKeys {
     val newSessionStart = SharedKey.appStorage("new-session-start", NewSessionStart.DefaultDirectory)
 
     /** Settings › Text To Speech › Voice used when reading a reply aloud. */
-    val speechVoice = SharedKey.appStorage("text-to-speech-voice", SpeechVoice.Default)
+    val speechVoice = SharedKey.appStorage("text-to-speech-voice", SpeechVoice.Voice1)
 
     /** Settings › Text To Speech › Speed used when reading a reply aloud. */
     val speechSpeed = SharedKey.appStorage("text-to-speech-speed", SpeechSpeed.Normal)

@@ -76,11 +76,12 @@
     <string name="core_this_device_casual_name_tablet">الجهاز اللوحي</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">افتراضي النظام</string>
-    <string name="core_speech_voice_clear">واضح</string>
-    <string name="core_speech_voice_warm">دافئ</string>
-    <string name="core_speech_voice_bright">مشرق</string>
-    <string name="core_speech_voice_deep">عميق</string>
+    <string name="core_speech_voice_1">الصوت 1</string>
+    <string name="core_speech_voice_2">الصوت 2</string>
+    <string name="core_speech_voice_3">الصوت 3</string>
+    <string name="core_speech_voice_4">الصوت 4</string>
+    <string name="core_speech_voice_5">الصوت 5</string>
+    <string name="core_speech_voice_6">الصوت 6</string>
     <string name="core_speech_speed_slow">0.75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1.25×</string>

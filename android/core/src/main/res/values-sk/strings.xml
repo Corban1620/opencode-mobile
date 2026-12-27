@@ -74,11 +74,12 @@
     <string name="core_this_device_casual_name_tablet">tablet</string>
 
     <!-- Text To Speech (reading replies aloud) -->
-    <string name="core_speech_voice_default">Predvolené zo systému</string>
-    <string name="core_speech_voice_clear">Čistý</string>
-    <string name="core_speech_voice_warm">Hrejivý</string>
-    <string name="core_speech_voice_bright">Jasný</string>
-    <string name="core_speech_voice_deep">Hlboký</string>
+    <string name="core_speech_voice_1">Hlas 1</string>
+    <string name="core_speech_voice_2">Hlas 2</string>
+    <string name="core_speech_voice_3">Hlas 3</string>
+    <string name="core_speech_voice_4">Hlas 4</string>
+    <string name="core_speech_voice_5">Hlas 5</string>
+    <string name="core_speech_voice_6">Hlas 6</string>
     <string name="core_speech_speed_slow">0,75×</string>
     <string name="core_speech_speed_normal">1×</string>
     <string name="core_speech_speed_fast">1,25×</string>

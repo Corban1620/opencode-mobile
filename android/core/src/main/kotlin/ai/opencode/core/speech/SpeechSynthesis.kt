@@ -87,7 +87,6 @@ private class AndroidSpeechSynthesis(private val context: Context) : SpeechSynth
     private val _playback = MutableStateFlow(SpeechPlayback())
     override val playback: StateFlow<SpeechPlayback> = _playback.asStateFlow()
     private var engine: TextToSpeech? = null
-    private var initFailed = false
     private var generation = 0
     private var request: Request? = null
 
@@ -112,17 +111,14 @@ private class AndroidSpeechSynthesis(private val context: Context) : SpeechSynth
     }
 
     private fun initialize(current: Request) {
-        if (initFailed) {
-            request = null
-            _playback.value = SpeechPlayback()
-            return
-        }
         try {
-            engine = TextToSpeech(context.applicationContext) { status ->
+            val holder = arrayOfNulls<TextToSpeech>(1)
+            holder[0] = TextToSpeech(context.applicationContext) { status ->
+                val created = holder[0] ?: return@TextToSpeech
                 if (status != TextToSpeech.SUCCESS) {
                     AppLog.voice.error { "speech-init-failed status=$status" }
-                    initFailed = true
                     synchronized(this) {
+                        if (engine === created) engine = null
                         if (request?.generation == current.generation) {
                             request = null
                             _playback.value = SpeechPlayback()
@@ -130,13 +126,12 @@ private class AndroidSpeechSynthesis(private val context: Context) : SpeechSynth
                     }
                     return@TextToSpeech
                 }
-                val created = engine ?: return@TextToSpeech
                 created.setOnUtteranceProgressListener(listener)
                 synchronized(this) { request?.let { start(it, created) } }
             }
+            engine = holder[0]
         } catch (error: Exception) {
             AppLog.voice.error { "speech-init-error ${error.javaClass.simpleName}" }
-            initFailed = true
             request = null
             _playback.value = SpeechPlayback()
         }
